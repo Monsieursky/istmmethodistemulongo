@@ -15,17 +15,14 @@
 
 <body>
 
-    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
-    <div class="bg-gray-900  bg-[url('image.jpg')] bg-cover bg-center bg-no-repeat h-90 opacity-100">
+    <div class="bg-gray-900  bg-[url('images/coll.jpg')] bg-cover bg-center bg-no-repeat h-120 opacity-100">
         <header class="absolute inset-x-0 top-0 z-50">
-            <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
+         <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
                 <div class="flex lg:flex-1">
                     <a href="#" class="-m-1.5 p-1.5">
-                        <span class="sr-only">Your Company</span>
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600" alt=""
-                            class="h-8 w-auto dark:hidden" />
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt=""
-                            class="h-8 w-auto not-dark:hidden" />
+                        <span class="sr-only">ISTM METHODISTE MULONGO</span>
+                        <img src="images/logo.png" alt="" class="h-20 w-auto dark:hidden" />
+                        <img src="images/logo.png" alt="" class="h-20 w-auto not-dark:hidden" />
                     </a>
                 </div>
                 <div class="flex lg:hidden">
@@ -54,21 +51,21 @@
                 </div>
 
                 <div class="hidden lg:flex lg:flex-1 lg:justify-end">
-                    <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Log in <span
+                    <a href="portail.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Log in <span
                             aria-hidden="true">&rarr;</span></a>
                 </div>
             </nav>
-            <el-dialog>
+           <el-dialog>
                 <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
                     <div tabindex="0" class="fixed inset-0 focus:outline-none">
                         <el-dialog-panel
-                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
+                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10 dark:bg-[url('images/facc.jpg')] bg-cover bg-center dark:sm:ring-gray-100/10">
                             <div class="flex items-center justify-between">
                                 <a href="#" class="-m-1.5 p-1.5">
-                                    <span class="sr-only">Your Company</span>
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+                                    <span class="sr-only">El dorado nursing</span>
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto dark:hidden" />
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto not-dark:hidden" />
                                 </a>
                                 <button type="button" command="close" commandfor="mobile-menu"
@@ -83,23 +80,23 @@
                             <div class="mt-6 flow-root">
                                 <div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
                                     <div class="space-y-2 py-6">
-                                        <a href="#"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Accueil</a>
-                                        <a href="#"
+                                        <a href="index.html"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-900 dark:text-white dark:hover:bg-white/5">Accueil</a>
+                                        <a href="actualites.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Actualités</a>
-                                        <a href="#"
+                                        <a href="presentation.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Presentation</a>
-                                        <a href="#"
+                                        <a href="programmes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Admission
                                             & Programmes</a>
-                                        <a href="#"
+                                        <a href="facultes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Facultés</a>
-                                        <a href="#"
+                                        <a href="bibliotheque.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Bibliothèques</a>
 
                                     </div>
                                     <div class="py-6">
-                                        <a href="#"
+                                        <a href="portail.html"
                                             class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Log
                                             in</a>
                                     </div>
@@ -145,124 +142,112 @@
 
    
 <!-- -------------------------------------Facultes-------------------------- -->
-<section class="max-w-7xl mx-auto px-6 py-16">
+ <section class="py-10 pt-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Mot de bienvenue -->
+            <div class="text-center">
 
-    <!-- Titre -->
-    <div class="text-center mb-12">
-        <h2 class="text-4xl font-bold text-gray-800">
-            Nos Facultés
-        </h2>
-        <p class="mt-3 text-gray-600"> Découvrez les différentes facultés de notre Institution.</p>
-    </div>
+                <h1 class="xl:text-5xl text-3xl font-bold text-slate-900">
+                   Decouvrez les meilleurs de nos facultés
+                </h1>
 
-    <!-- Facultés -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Ligne -->
+                <div class="w-20 h-1 bg-blue-700 mx-auto mt-6 rounded"></div>
 
-        <!-- Faculté -->
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?1" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Médecine</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Formation des futurs professionnels de la santé.
+                <!-- Description -->
+                <p class="max-w-screen mx-auto mt-8 xl:text-xl justify text-slate-600 leading-relaxed">
+                    Notre université offre un cadre d'apprentissage moderne et inclusif,
+                    favorisant l'excellence académique, la recherche scientifique et l'acquisition
+                    des compétences nécessaires pour réussir dans un monde en constante
+                    évolution. Ensemble, construisons votre avenir et celui de notre société.
                 </p>
+                <br><br>
+                <hr class="py-5">
+
+            </div>
+            <!---------------------------------------------- FACULTES -------------------------------->
+            <div class=" mx-auto pt-6">
+ 
+
+                <!-- Grille 6 colonnes -->
+                <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-4">
+
+                    <!-- Soins génraux -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-auto bg-center group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/soins\ generaux');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Soins Généraux</h3>
+                        </div>
+                    </div>
+
+                    <!-- pédiatrie -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/pediatrie.jfif');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Pédiatrie</h3>
+                        </div>
+                    </div>
+
+                    <!-- sage femme -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/sagefemme.jfif');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Sage-Femme</h3>
+                        </div>
+                    </div>
+
+                  
+
+                    <!-- informatique -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/info.jfif');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Informatique</h3>
+                        </div>
+                    </div>
+                    <!-- francais langues -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/langues.jfif');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Francais Langues Africaines</h3>
+                        </div>
+                    </div>
+
+                  
+
+                     <!-- gestion -->
+                    <div class="relative h-40  overflow-hidden group">
+                        <div class="absolute inset-0 bg-center bg-cover group-hover:scale-110 transition-transform duration-500"
+                            style="background-image: url('images/gestion.jfif');">
+                        </div>
+                        <div class="absolute inset-0 bg-black/60"></div>
+                        <div class="relative h-full flex items-center justify-center text-center p-4">
+                            <h3 class="text-white font-semibold text-lg">Gestion et Administration des Institutions Scolaires et formation</h3>
+                        </div>
+                    </div>
+
+                </div>
+
             </div>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?2" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Droit</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Études juridiques et sciences politiques.
-                </p>
-            </div>
-        </div>
 
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?3" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Sciences</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Recherche et innovation scientifique.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?4" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Économie</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Gestion, finance et développement économique.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?5" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Polytechnique</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Formation des ingénieurs de demain.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?6" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Agronomie</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Agriculture durable et sécurité alimentaire.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?7" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Psychologie</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Étude du comportement humain.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?8" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Lettres</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Langues, littérature et communication.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?9" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Informatique</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Développement logiciel et intelligence artificielle.
-                </p>
-            </div>
-        </div>
-
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
-            <img src="https://picsum.photos/400/250?10" class="w-full h-40 object-cover">
-            <div class="p-5">
-                <h3 class="font-bold text-lg">Théologie</h3>
-                <p class="text-gray-600 text-sm mt-2">
-                    Formation spirituelle et études religieuses.
-                </p>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
+    </section>
 
 
 </body>

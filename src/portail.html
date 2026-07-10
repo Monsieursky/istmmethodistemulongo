@@ -16,16 +16,14 @@
 <body>
 
     <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
-    <div class="bg-gray-900  bg-[url('image.jpg')] bg-cover bg-center bg-no-repeat h-90 opacity-100">
+    <div class="bg-gray-900  bg-[url('images/hero.jpg')] bg-cover bg-center bg-no-repeat h-120 opacity-100">
         <header class="absolute inset-x-0 top-0 z-50">
-            <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
+           <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
                 <div class="flex lg:flex-1">
                     <a href="#" class="-m-1.5 p-1.5">
-                        <span class="sr-only">Your Company</span>
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600" alt=""
-                            class="h-8 w-auto dark:hidden" />
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt=""
-                            class="h-8 w-auto not-dark:hidden" />
+                        <span class="sr-only">ISTM METHODISTE MULONGO</span>
+                        <img src="images/logo.png" alt="" class="h-20 w-auto dark:hidden" />
+                        <img src="images/logo.png" alt="" class="h-20 w-auto not-dark:hidden" />
                     </a>
                 </div>
                 <div class="flex lg:hidden">
@@ -54,21 +52,21 @@
                 </div>
 
                 <div class="hidden lg:flex lg:flex-1 lg:justify-end">
-                    <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Log in <span
+                    <a href="portail.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Log in <span
                             aria-hidden="true">&rarr;</span></a>
                 </div>
             </nav>
-            <el-dialog>
+           <el-dialog>
                 <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
                     <div tabindex="0" class="fixed inset-0 focus:outline-none">
                         <el-dialog-panel
-                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
+                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10 dark:bg-[url('images/facc.jpg')] bg-cover bg-center dark:sm:ring-gray-100/10">
                             <div class="flex items-center justify-between">
                                 <a href="#" class="-m-1.5 p-1.5">
-                                    <span class="sr-only">Your Company</span>
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+                                    <span class="sr-only">El dorado nursing</span>
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto dark:hidden" />
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto not-dark:hidden" />
                                 </a>
                                 <button type="button" command="close" commandfor="mobile-menu"
@@ -83,23 +81,23 @@
                             <div class="mt-6 flow-root">
                                 <div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
                                     <div class="space-y-2 py-6">
-                                        <a href="#"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Accueil</a>
-                                        <a href="#"
+                                        <a href="index.html"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-900 dark:text-white dark:hover:bg-white/5">Accueil</a>
+                                        <a href="actualites.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Actualités</a>
-                                        <a href="#"
+                                        <a href="presentation.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Presentation</a>
-                                        <a href="#"
+                                        <a href="programmes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Admission
                                             & Programmes</a>
-                                        <a href="#"
+                                        <a href="facultes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Facultés</a>
-                                        <a href="#"
+                                        <a href="bibliotheque.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Bibliothèques</a>
 
                                     </div>
                                     <div class="py-6">
-                                        <a href="#"
+                                        <a href="portail.html"
                                             class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Log
                                             in</a>
                                     </div>
@@ -318,15 +316,11 @@
     <div class="bg-gray-100">
         <div class="container px-5 py-6 mx-auto flex items-center sm:flex-row flex-col">
             <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round"
-                    stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-indigo-500 rounded-full"
-                    viewBox="0 0 24 24">
-                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                </svg>
+                <img src="images/logo.png" alt="" class="w-16 h-10">
                 <span class="ml-3 text-xl">El Dorado Nursing school</span>
             </a>
             <p class="text-sm text-gray-500 sm:ml-6 sm:mt-0 mt-4">© 2026 El dorado —
-                <a href="https://twitter.com/knyttneve" rel="noopener noreferrer" class="text-gray-600 ml-1"
+                <a href="mailto:eldoradoistmmulongo2@gmaiL.com" rel="noopener noreferrer" class="text-gray-600 ml-1"
                     target="_blank">@eldoradoistmmulongo2@gmail.com</a>
             </p>
             <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">

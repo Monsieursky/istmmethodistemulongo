@@ -15,17 +15,14 @@
 
 <body>
 
-    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
-    <div class="bg-gray-900  bg-[url('image.jpg')] bg-cover bg-center bg-no-repeat h-90 opacity-100">
+    <div class="bg-gray-900  bg-[url('images/hero.jpg')] bg-cover bg-center bg-no-repeat h-120 opacity-100">
         <header class="absolute inset-x-0 top-0 z-50">
-            <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
+          <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
                 <div class="flex lg:flex-1">
                     <a href="#" class="-m-1.5 p-1.5">
-                        <span class="sr-only">Your Company</span>
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600" alt=""
-                            class="h-8 w-auto dark:hidden" />
-                        <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt=""
-                            class="h-8 w-auto not-dark:hidden" />
+                        <span class="sr-only">ISTM METHODISTE MULONGO</span>
+                        <img src="images/logo.png" alt="" class="h-20 w-auto dark:hidden" />
+                        <img src="images/logo.png" alt="" class="h-20 w-auto not-dark:hidden" />
                     </a>
                 </div>
                 <div class="flex lg:hidden">
@@ -58,17 +55,17 @@
                             aria-hidden="true">&rarr;</span></a>
                 </div>
             </nav>
-            <el-dialog>
+          <el-dialog>
                 <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
                     <div tabindex="0" class="fixed inset-0 focus:outline-none">
                         <el-dialog-panel
-                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
+                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10 dark:bg-[url('images/facc.jpg')] bg-cover bg-center dark:sm:ring-gray-100/10">
                             <div class="flex items-center justify-between">
                                 <a href="#" class="-m-1.5 p-1.5">
-                                    <span class="sr-only">Your Company</span>
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+                                    <span class="sr-only">El dorado nursing</span>
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto dark:hidden" />
-                                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+                                    <img src="images/logo.png"
                                         alt="" class="h-8 w-auto not-dark:hidden" />
                                 </a>
                                 <button type="button" command="close" commandfor="mobile-menu"
@@ -83,23 +80,23 @@
                             <div class="mt-6 flow-root">
                                 <div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
                                     <div class="space-y-2 py-6">
-                                        <a href="#"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Accueil</a>
-                                        <a href="#"
+                                        <a href="index.html"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-900 dark:text-white dark:hover:bg-white/5">Accueil</a>
+                                        <a href="actualites.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Actualités</a>
-                                        <a href="#"
+                                        <a href="presentation.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Presentation</a>
-                                        <a href="#"
+                                        <a href="programmes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Admission
                                             & Programmes</a>
-                                        <a href="#"
+                                        <a href="facultes.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Facultés</a>
-                                        <a href="#"
+                                        <a href="bibliotheque.html"
                                             class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Bibliothèques</a>
 
                                     </div>
                                     <div class="py-6">
-                                        <a href="#"
+                                        <a href="portail.html"
                                             class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Log
                                             in</a>
                                     </div>
@@ -125,333 +122,332 @@
                         class="inline-flex justify-between items-center py-1 px-1 pr-4 mb-7 text-sm text-gray-700 bg-gray-100 rounded-full dark:bg-gray-800 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
                         role="alert">
                         <span class="text-xs bg-primary-600 rounded-full text-white px-4 py-1.5 mr-3">News</span> <span
-                        <svg class="ml-2 w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                            <svg class="ml-2 w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                             xmlns="http://www.w3.org/2000/svg">
                             <path fill-rule="evenodd"
                                 d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
                                 clip-rule="evenodd"></path>
-                        </svg>
+                            </svg>
                     </a>
                     <h1
-                        class="mb-4 text-4xl font-extrabold tracking-tight leading-none text-gray-900 md:text-5xl lg:text-6xl dark:text-white">
-                        ACTUALITES ET NEWS</h1>
-                   
+                        class="mb-4 text-4xl font-bold tracking-tight leading-none text-gray-900 md:text-5xl lg:text-6xl dark:text-white">
+                        Qui sommes nous ?</h1>
+
 
 
                 </div>
             </section>
         </div>
     </div>
-<!-----------------------------------------QUI SOMMES NOUS ------------------->
-<section class="max-w-7xl mx-auto px-6 py-16">
+    <!-----------------------------------------QUI SOMMES NOUS ------------------->
+    <section class="max-w-7xl mx-auto px-6 py-16">
 
-    <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
 
-        <!-- Image -->
-        <div class="relative">
-            <img src="images/ilus.jpg"
-                 alt="Présentation de l'université"
-                 class="rounded-2xl shadow-xl w-full h-[500px] object-cover">
+            <!-- Image -->
+            <div class="relative">
+                <img src="images/fac.jpg" alt="Présentation de l'université"
+                    class="rounded-2xl shadow-xl w-full h-[500px] object-cover">
 
-            <!-- Badge -->
-            <div class="absolute bottom-6 left-6 bg-blue-600 text-white px-6 py-4 rounded-xl shadow-lg">
-                <h3 class="text-2xl font-bold">20+ D'excellence</h3>
-                
+                <!-- Badge -->
+                <div class="absolute bottom-3 left-3 bg-blue-600 text-white px-6 py-2 rounded-t-xl shadow-lg">
+                    <h3 class="text-xl font-bold">20+ D'excellence</h3>
+
+                </div>
             </div>
+
+            <!-- Contenu -->
+            <div>
+
+
+
+                <h2 class="text-3xl font-bold text-gray-800 py-5">
+                    El Dorado Nursing School
+                </h2>
+
+                <p class="mt-6 text-gray-600 leading-8 text-justify">
+                   
+                    Notre université est un établissement d'enseignement supérieur
+                    dédié à la formation, à la recherche scientifique et au service
+                    de la communauté. Nous accompagnons nos étudiants dans leur
+                    développement académique, professionnel et humain.
+                </p>
+
+                <p class="mt-4 text-gray-600 leading-8 text-justify">
+                    Grâce à des infrastructures modernes, des enseignants qualifiés
+                    et des partenariats nationaux et internationaux, nous préparons
+                    les générations futures à relever les défis du monde contemporain. naux, nous préparons
+                    les générations futures à relever les défis du monde contemporain.  
+                </p>
+
+                  <p class="mt-4 text-gray-600 leading-8 text-justify">
+                    Grâce à des infrastructures modernes,
+                </p>
+                
+                
+                    <b class="text-blue-900">Lire plus</b>
+                <!-- Statistiques -->
+                <div class="grid grid-cols-4 gap-6 mt-8">
+
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <h3 class="text-xl font-bold text-gray-800">6</h3>
+                        <p class="text-gray-500">
+                            Facultés
+                        </p>
+                    </div>
+
+                    <div class="border-l-4 border-green-600 pl-4">
+                        <h3 class="text-xl font-bold text-gray-800">5000+</h3>
+                        <p class="text-gray-500">
+                            Étudiants
+                        </p>
+                    </div>
+
+                    <div class="border-l-4 border-yellow-500 pl-4">
+                        <h3 class="text-xl font-bold text-gray-800">50+</h3>
+                        <p class="text-gray-500">
+                            Enseignants
+                        </p>
+                    </div>
+
+                    <div class="border-l-4 border-red-500 pl-4">
+                        <h3 class="text-xl font-bold text-gray-800">100+</h3>
+                        <p class="text-gray-500">
+                            Partenaires
+                        </p>
+                    </div>
+
+                </div>
+
+               
+            </div>
+
         </div>
 
-        <!-- Contenu -->
-        <div>
+    </section>
+    <!-- -------------------------------------MISSION-------------------------- -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
 
-             
+            <!-- Titre -->
+            <div class="text-center mb-12">
+                <span class="text-gray-900 text-2xl font-semibold uppercase">
+                    Notre Mission
+                </span>
+
+                <h2 class="text-4xl font-bold text-gray-900 mt-2">
+                    Former, Innover et Servir
+                </h2>
+
+                <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+                    Notre université s'engage à offrir un enseignement de qualité,
+                    à promouvoir la recherche et à contribuer au développement
+                    durable de la société.
+                </p>
+            </div>
+
+            <!-- Cartes -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Carte 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+                    <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center text-2xl">
+                        🎓
+                    </div>
+
+                    <h3 class="font-bold text-xl mt-5">
+                        Former
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Offrir une formation académique de qualité adaptée aux défis actuels.
+                    </p>
+                </div>
+
+                <!-- Carte 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+                    <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center text-2xl">
+                        🔬
+                    </div>
+
+                    <h3 class="font-bold text-xl mt-5">
+                        Innover
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Encourager la recherche scientifique et les innovations technologiques.
+                    </p>
+                </div>
+
+                <!-- Carte 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+                    <div class="w-14 h-14 rounded-full bg-yellow-100 flex items-center justify-center text-2xl">
+                        🌍
+                    </div>
+
+                    <h3 class="font-bold text-xl mt-5">
+                        Servir
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Participer activement au développement économique et social.
+                    </p>
+                </div>
+
+                <!-- Carte 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+                    <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center text-2xl">
+                        🤝
+                    </div>
+
+                    <h3 class="font-bold text-xl mt-5">
+                        Inspirer
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Développer des leaders responsables, compétents et engagés.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- -------------------------------------VISION-------------------------- -->
+    <section class="bg-blue-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Titre -->
+            <div class="text-center mb-12">
+                <span class="uppercase tracking-widest text-blue-200 font-semibold">
+                    Notre Vision
+                </span>
+
+                <h2 class="text-4xl font-bold mt-3">
+                    Bâtir l'université de demain
+                </h2>
+
+                <p class="mt-4 max-w-3xl mx-auto text-blue-100">
+                    Nous aspirons à devenir une institution académique de référence,
+                    reconnue pour l'excellence de son enseignement, la qualité de sa
+                    recherche et sa contribution au développement durable de la société.
+                </p>
+            </div>
+
+            <!-- Objectifs -->
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Excellence -->
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">🎓</div>
+
+                    <h3 class="text-2xl font-bold">
+                        Excellence
+                    </h3>
+
+                    <p class="mt-3 text-blue-100">
+                        Offrir une formation académique de haut niveau répondant aux
+                        standards nationaux et internationaux.
+                    </p>
+                </div>
+
+                <!-- Innovation -->
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">🔬</div>
+
+                    <h3 class="text-2xl font-bold">
+                        Innovation
+                    </h3>
+
+                    <p class="mt-3 text-blue-100">
+                        Développer la recherche scientifique et encourager les
+                        innovations au service de la communauté.
+                    </p>
+                </div>
+
+                <!-- Impact -->
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">🌍</div>
+
+                    <h3 class="text-2xl font-bold">
+                        Impact
+                    </h3>
+
+                    <p class="mt-3 text-blue-100">
+                        Former des diplômés capables de contribuer au progrès
+                        économique, social et technologique.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- -------------------------------------PROJET A VENIR-------------------------- -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+
+        <!-- Titre -->
+        <div class="text-center mb-12">
+            <span class="text-blue-600 font-semibold uppercase">
+                Nos Projets d'Avenir
+            </span>
 
             <h2 class="text-4xl font-bold text-gray-800 mt-3">
-                Qui sommes nous?
+                Construire l'université de demain
             </h2>
 
-            <p class="mt-6 text-gray-600 leading-8 text-justify">
-                Notre université est un établissement d'enseignement supérieur
-                dédié à la formation, à la recherche scientifique et au service
-                de la communauté. Nous accompagnons nos étudiants dans leur
-                développement académique, professionnel et humain.
-            </p>
-
-            <p class="mt-4 text-gray-600 leading-8 text-justify">
-                Grâce à des infrastructures modernes, des enseignants qualifiés
-                et des partenariats nationaux et internationaux, nous préparons
-                les générations futures à relever les défis du monde contemporain.
-            </p>
-
-            <!-- Statistiques -->
-            <div class="grid grid-cols-2 gap-6 mt-8">
-
-                <div class="border-l-4 border-blue-600 pl-4">
-                    <h3 class="text-3xl font-bold text-gray-800">10</h3>
-                    <p class="text-gray-500">
-                        Facultés
-                    </p>
-                </div>
-
-                <div class="border-l-4 border-green-600 pl-4">
-                    <h3 class="text-3xl font-bold text-gray-800">5000+</h3>
-                    <p class="text-gray-500">
-                        Étudiants
-                    </p>
-                </div>
-
-                <div class="border-l-4 border-yellow-500 pl-4">
-                    <h3 class="text-3xl font-bold text-gray-800">300+</h3>
-                    <p class="text-gray-500">
-                        Enseignants
-                    </p>
-                </div>
-
-                <div class="border-l-4 border-red-500 pl-4">
-                    <h3 class="text-3xl font-bold text-gray-800">100+</h3>
-                    <p class="text-gray-500">
-                        Partenaires
-                    </p>
-                </div>
-
-            </div>
-
-            <!-- Bouton -->
-            <a href="#"
-               class="inline-block mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
-                En savoir plus
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- -------------------------------------MISSION-------------------------- -->
-<section class="py-16">
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- Titre -->
-        <div class="text-center mb-12">
-            <span class="text-gray-900 text-2xl font-semibold uppercase">
-                Notre Mission
-            </span>
-
-            <h2 class="text-4xl font-bold text-gray-900 mt-2">
-                Former, Innover et Servir
-            </h2>
-
-            <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
-                Notre université s'engage à offrir un enseignement de qualité,
-                à promouvoir la recherche et à contribuer au développement
-                durable de la société.
+            <p class="text-gray-600 mt-4 max-w-3xl mx-auto">
+                Nous investissons dans des projets innovants afin d'améliorer
+                l'enseignement, la recherche et le cadre de vie universitaire.
             </p>
         </div>
 
-        <!-- Cartes -->
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Grille -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            <!-- Carte 1 -->
-            <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
-                <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center text-2xl">
-                    🎓
+            <!-- Projet 1 -->
+            <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
+                <img src="images/library.jfif"
+                    class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Nouvelle Bibliothèque</h3>
+                    <p class="mt-3 text-gray-600">
+                        Construction d'un espace moderne dédié à la recherche et à l'apprentissage.
+                    </p>
                 </div>
-
-                <h3 class="font-bold text-xl mt-5">
-                    Former
-                </h3>
-
-                <p class="text-gray-600 mt-3">
-                    Offrir une formation académique de qualité adaptée aux défis actuels.
-                </p>
             </div>
 
-            <!-- Carte 2 -->
-            <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
-                <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center text-2xl">
-                    🔬
+            <!-- Projet 2 -->
+            <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
+                <img src="images/info.jfif"
+                    class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Laboratoires Innovants</h3>
+                    <p class="mt-3 text-gray-600">
+                        Développement d'infrastructures scientifiques de nouvelle génération.
+                    </p>
                 </div>
-
-                <h3 class="font-bold text-xl mt-5">
-                    Innover
-                </h3>
-
-                <p class="text-gray-600 mt-3">
-                    Encourager la recherche scientifique et les innovations technologiques.
-                </p>
             </div>
 
-            <!-- Carte 3 -->
-            <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
-                <div class="w-14 h-14 rounded-full bg-yellow-100 flex items-center justify-center text-2xl">
-                    🌍
+            <!-- Projet 3 -->
+            <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
+                <img src="images/fac.jpg"
+                    class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Campus Numérique</h3>
+                    <p class="mt-3 text-gray-600">
+                        Mise en place de plateformes digitales pour l'enseignement à distance.
+                    </p>
                 </div>
-
-                <h3 class="font-bold text-xl mt-5">
-                    Servir
-                </h3>
-
-                <p class="text-gray-600 mt-3">
-                    Participer activement au développement économique et social.
-                </p>
-            </div>
-
-            <!-- Carte 4 -->
-            <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
-                <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center text-2xl">
-                    🤝
-                </div>
-
-                <h3 class="font-bold text-xl mt-5">
-                    Inspirer
-                </h3>
-
-                <p class="text-gray-600 mt-3">
-                    Développer des leaders responsables, compétents et engagés.
-                </p>
             </div>
 
         </div>
 
-    </div>
-</section>
-
-
-
-
-<!-- -------------------------------------VISION-------------------------- -->
-<section class="bg-blue-900 text-white py-16">
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- Titre -->
-        <div class="text-center mb-12">
-            <span class="uppercase tracking-widest text-blue-200 font-semibold">
-                Notre Vision
-            </span>
-
-            <h2 class="text-4xl font-bold mt-3">
-                Bâtir l'université de demain
-            </h2>
-
-            <p class="mt-4 max-w-3xl mx-auto text-blue-100">
-                Nous aspirons à devenir une institution académique de référence,
-                reconnue pour l'excellence de son enseignement, la qualité de sa
-                recherche et sa contribution au développement durable de la société.
-            </p>
-        </div>
-
-        <!-- Objectifs -->
-        <div class="grid md:grid-cols-3 gap-8">
-
-            <!-- Excellence -->
-            <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
-                <div class="text-5xl mb-4">🎓</div>
-
-                <h3 class="text-2xl font-bold">
-                    Excellence
-                </h3>
-
-                <p class="mt-3 text-blue-100">
-                    Offrir une formation académique de haut niveau répondant aux
-                    standards nationaux et internationaux.
-                </p>
-            </div>
-
-            <!-- Innovation -->
-            <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
-                <div class="text-5xl mb-4">🔬</div>
-
-                <h3 class="text-2xl font-bold">
-                    Innovation
-                </h3>
-
-                <p class="mt-3 text-blue-100">
-                    Développer la recherche scientifique et encourager les
-                    innovations au service de la communauté.
-                </p>
-            </div>
-
-            <!-- Impact -->
-            <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl">
-                <div class="text-5xl mb-4">🌍</div>
-
-                <h3 class="text-2xl font-bold">
-                    Impact
-                </h3>
-
-                <p class="mt-3 text-blue-100">
-                    Former des diplômés capables de contribuer au progrès
-                    économique, social et technologique.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-<!-- -------------------------------------PROJET A VENIR-------------------------- -->
-<section class="max-w-7xl mx-auto px-6 py-16">
-
-    <!-- Titre -->
-    <div class="text-center mb-12">
-        <span class="text-blue-600 font-semibold uppercase">
-            Nos Projets d'Avenir
-        </span>
-
-        <h2 class="text-4xl font-bold text-gray-800 mt-3">
-            Construire l'université de demain
-        </h2>
-
-        <p class="text-gray-600 mt-4 max-w-3xl mx-auto">
-            Nous investissons dans des projets innovants afin d'améliorer
-            l'enseignement, la recherche et le cadre de vie universitaire.
-        </p>
-    </div>
-
-    <!-- Grille -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-        <!-- Projet 1 -->
-        <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
-            <img src="https://picsum.photos/600/400?1"
-                 class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
-
-            <div class="p-6">
-                <h3 class="text-xl font-bold">Nouvelle Bibliothèque</h3>
-                <p class="mt-3 text-gray-600">
-                    Construction d'un espace moderne dédié à la recherche et à l'apprentissage.
-                </p>
-            </div>
-        </div>
-
-        <!-- Projet 2 -->
-        <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
-            <img src="https://picsum.photos/600/400?2"
-                 class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
-
-            <div class="p-6">
-                <h3 class="text-xl font-bold">Laboratoires Innovants</h3>
-                <p class="mt-3 text-gray-600">
-                    Développement d'infrastructures scientifiques de nouvelle génération.
-                </p>
-            </div>
-        </div>
-
-        <!-- Projet 3 -->
-        <div class="group overflow-hidden rounded-2xl shadow-lg bg-white">
-            <img src="https://picsum.photos/600/400?3"
-                 class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
-
-            <div class="p-6">
-                <h3 class="text-xl font-bold">Campus Numérique</h3>
-                <p class="mt-3 text-gray-600">
-                    Mise en place de plateformes digitales pour l'enseignement à distance.
-                </p>
-            </div>
-        </div>
-        
-    </div>
-
-</section>
+    </section>
 
 
 </body>
