@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Administration | ISTM & ISP</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+
+        tailwind.config = {
+
+            theme: {
+
+                extend: {
+
+                    colors: {
+
+                        institution: '#0B2A5B',
+
+                        gold: '#EAB308'
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+</head>
+
+
+<body class="bg-gray-100">
+
+
+<!-- ================================================= -->
+<!-- LAYOUT -->
+<!-- ================================================= -->
+
+<div class="flex min-h-screen">
+
+
+<!-- ================================================= -->
+<!-- SIDEBAR -->
+<!-- ================================================= -->
+
+<aside id="sidebar"
+       class="fixed lg:static inset-y-0 left-0 z-50
+              w-72 bg-blue-950 text-white
+              transform -translate-x-full
+              lg:translate-x-0 transition-transform
+              duration-300">
+
+
+    <!-- LOGO -->
+
+    <div class="h-20 px-6 flex items-center
+                border-b border-blue-900">
+
+        <div class="flex items-center gap-3">
+
+            <div class="w-11 h-11 bg-yellow-500
+                        rounded-xl flex items-center
+                        justify-center font-black">
+
+                ISTM
+
+            </div>
+
+            <div>
+
+                <h1 class="font-bold">
+                    ISTM & ISP
+                </h1>
+
+                <p class="text-xs text-blue-300">
+                    Administration
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MENU -->
+
+    <nav class="p-4 space-y-1 overflow-y-auto
+                h-[calc(100vh-80px)]">
+
+
+        <p class="text-xs text-blue-400 uppercase
+                  font-bold px-4 pt-2 pb-3">
+
+            Général
+
+        </p>
+
+
+        <!-- DASHBOARD -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl bg-yellow-500 text-white">
+
+            <span>🏠</span>
+
+            <span>Dashboard</span>
+
+        </a>
+
+
+        <!-- INSTITUTION -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>🏛️</span>
+
+            <span>Institutions</span>
+
+        </a>
+
+
+        <!-- FACULTES -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>🎓</span>
+
+            <span>Facultés</span>
+
+        </a>
+
+
+        <!-- PROGRAMMES -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>📚</span>
+
+            <span>Programmes</span>
+
+        </a>
+
+
+
+        <p class="text-xs text-blue-400 uppercase
+                  font-bold px-4 pt-6 pb-3">
+
+            Scolarité
+
+        </p>
+
+
+        <!-- ETUDIANTS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>👨‍🎓</span>
+
+            <span>Étudiants</span>
+
+        </a>
+
+
+        <!-- INSCRIPTIONS -->
+
+        <a href="#"
+           class="flex items-center justify-between
+                  px-4 py-3 rounded-xl
+                  hover:bg-blue-900 transition">
+
+            <div class="flex items-center gap-3">
+
+                <span>📝</span>
+
+                <span>Inscriptions</span>
+
+            </div>
+
+            <span class="bg-red-500 text-xs
+                         px-2 py-1 rounded-full">
+
+                12
+
+            </span>
+
+        </a>
+
+
+        <!-- PAIEMENTS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>💰</span>
+
+            <span>Paiements</span>
+
+        </a>
+
+
+        <!-- ENSEIGNANTS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>👨‍🏫</span>
+
+            <span>Enseignants</span>
+
+        </a>
+
+
+
+        <p class="text-xs text-blue-400 uppercase
+                  font-bold px-4 pt-6 pb-3">
+
+            Contenu du site
+
+        </p>
+
+
+        <!-- ACTUALITES -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>📰</span>
+
+            <span>Actualités</span>
+
+        </a>
+
+
+        <!-- EVENEMENTS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>📅</span>
+
+            <span>Événements</span>
+
+        </a>
+
+
+        <!-- BIBLIOTHEQUE -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>📖</span>
+
+            <span>Bibliothèque</span>
+
+        </a>
+
+
+        <!-- DOCUMENTS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>📄</span>
+
+            <span>Documents</span>
+
+        </a>
+
+
+        <!-- GALERIE -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>🖼️</span>
+
+            <span>Galerie</span>
+
+        </a>
+
+
+        <!-- NOTIFICATIONS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>🔔</span>
+
+            <span>Notifications</span>
+
+        </a>
+
+
+
+        <p class="text-xs text-blue-400 uppercase
+                  font-bold px-4 pt-6 pb-3">
+
+            Administration
+
+        </p>
+
+
+        <!-- UTILISATEURS -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>👤</span>
+
+            <span>Utilisateurs</span>
+
+        </a>
+
+
+        <!-- ROLES -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>🔐</span>
+
+            <span>Rôles & permissions</span>
+
+        </a>
+
+
+        <!-- PARAMETRES -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl hover:bg-blue-900 transition">
+
+            <span>⚙️</span>
+
+            <span>Paramètres</span>
+
+        </a>
+
+
+        <!-- DECONNEXION -->
+
+        <a href="#"
+           class="flex items-center gap-3 px-4 py-3
+                  rounded-xl text-red-300
+                  hover:bg-red-500/10 transition">
+
+            <span>🚪</span>
+
+            <span>Déconnexion</span>
+
+        </a>
+
+    </nav>
+
+</aside>
+
+
+
+<!-- ================================================= -->
+<!-- CONTENU -->
+<!-- ================================================= -->
+
+<div class="flex-1 min-w-0">
+
+
+<!-- TOPBAR -->
+
+<header class="h-20 bg-white border-b
+               flex items-center justify-between
+               px-5 lg:px-8 sticky top-0 z-40">
+
+
+    <div class="flex items-center gap-4">
+
+
+        <!-- MOBILE MENU -->
+
+        <button onclick="toggleSidebar()"
+                class="lg:hidden w-10 h-10
+                       rounded-lg bg-gray-100">
+
+            ☰
+
+        </button>
+
+
+        <div>
+
+            <h2 class="text-xl font-bold text-blue-950">
+
+                Tableau de bord
+
+            </h2>
+
+            <p class="text-xs text-gray-500">
+
+                Administration générale
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="flex items-center gap-4">
+
+
+        <!-- SEARCH -->
+
+        <div class="hidden md:flex items-center
+                    bg-gray-100 rounded-xl px-4 py-2">
+
+            <span>🔎</span>
+
+            <input
+                type="text"
+                placeholder="Rechercher..."
+                class="bg-transparent outline-none
+                       px-2 text-sm w-48"
+            >
+
+        </div>
+
+
+        <!-- NOTIFICATION -->
+
+        <button class="relative w-10 h-10
+                       bg-gray-100 rounded-xl">
+
+            🔔
+
+            <span class="absolute -top-1 -right-1
+                         w-5 h-5 bg-red-500
+                         text-white text-xs
+                         rounded-full flex items-center
+                         justify-center">
+
+                3
+
+            </span>
+
+        </button>
+
+
+        <!-- PROFILE -->
+
+        <div class="flex items-center gap-3">
+
+            <div class="w-10 h-10 rounded-full
+                        bg-blue-950 text-white
+                        flex items-center justify-center
+                        font-bold">
+
+                A
+
+            </div>
+
+            <div class="hidden md:block">
+
+                <p class="font-semibold text-sm">
+                    Administrateur
+                </p>
+
+                <p class="text-xs text-gray-500">
+                    Super Admin
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================================================= -->
+<!-- MAIN -->
+<!-- ================================================= -->
+
+<main class="p-5 lg:p-8">
+
+
+    <!-- BIENVENUE -->
+
+    <div class="mb-8">
+
+        <h1 class="text-2xl md:text-3xl
+                   font-extrabold text-blue-950">
+
+            Bienvenue dans votre espace
+            d'administration 👋
+
+        </h1>
+
+        <p class="text-gray-500 mt-2">
+
+            Gérez l'ensemble des activités
+            académiques et du site web.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- STATISTIQUES -->
+    <!-- ================================================= -->
+
+    <div class="grid sm:grid-cols-2
+                xl:grid-cols-4 gap-5">
+
+
+        <!-- ETUDIANTS -->
+
+        <div class="bg-white rounded-2xl p-6
+                    shadow-sm border border-gray-100">
+
+            <div class="flex justify-between">
+
+                <div>
+
+                    <p class="text-sm text-gray-500">
+                        Étudiants
+                    </p>
+
+                    <h3 class="text-3xl font-extrabold
+                               text-blue-950 mt-2">
+
+                        1,248
+
+                    </h3>
+
+                </div>
+
+                <div class="w-12 h-12
+                            bg-blue-100 rounded-xl
+                            flex items-center justify-center">
+
+                    👨‍🎓
+
+                </div>
+
+            </div>
+
+            <p class="text-green-600 text-sm mt-4">
+                ↑ 12% cette année
+            </p>
+
+        </div>
+
+
+
+        <!-- ENSEIGNANTS -->
+
+        <div class="bg-white rounded-2xl p-6
+                    shadow-sm border border-gray-100">
+
+            <div class="flex justify-between">
+
+                <div>
+
+                    <p class="text-sm text-gray-500">
+                        Enseignants
+                    </p>
+
+                    <h3 class="text-3xl font-extrabold
+                               text-blue-950 mt-2">
+
+                        64
+
+                    </h3>
+
+                </div>
+
+                <div class="w-12 h-12
+                            bg-purple-100 rounded-xl
+                            flex items-center justify-center">
+
+                    👨‍🏫
+
+                </div>
+
+            </div>
+
+            <p class="text-green-600 text-sm mt-4">
+                Personnel actif
+            </p>
+
+        </div>
+
+
+
+        <!-- INSCRIPTIONS -->
+
+        <div class="bg-white rounded-2xl p-6
+                    shadow-sm border border-gray-100">
+
+            <div class="flex justify-between">
+
+                <div>
+
+                    <p class="text-sm text-gray-500">
+                        Inscriptions
+                    </p>
+
+                    <h3 class="text-3xl font-extrabold
+                               text-blue-950 mt-2">
+
+                        86
+
+                    </h3>
+
+                </div>
+
+                <div class="w-12 h-12
+                            bg-yellow-100 rounded-xl
+                            flex items-center justify-center">
+
+                    📝
+
+                </div>
+
+            </div>
+
+            <p class="text-orange-600 text-sm mt-4">
+                12 en attente
+            </p>
+
+        </div>
+
+
+
+        <!-- PAIEMENTS -->
+
+        <div class="bg-white rounded-2xl p-6
+                    shadow-sm border border-gray-100">
+
+            <div class="flex justify-between">
+
+                <div>
+
+                    <p class="text-sm text-gray-500">
+                        Paiements
+                    </p>
+
+                    <h3 class="text-3xl font-extrabold
+                               text-blue-950 mt-2">
+
+                        $25,450
+
+                    </h3>
+
+                </div>
+
+                <div class="w-12 h-12
+                            bg-green-100 rounded-xl
+                            flex items-center justify-center">
+
+                    💰
+
+                </div>
+
+            </div>
+
+            <p class="text-green-600 text-sm mt-4">
+                Ce mois
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- GRAPHIQUES / ACTIVITE -->
+    <!-- ================================================= -->
+
+    <div class="grid xl:grid-cols-3 gap-6 mt-6">
+
+
+        <!-- ACTIVITE -->
+
+        <div class="xl:col-span-2
+                    bg-white rounded-2xl
+                    p-6 shadow-sm">
+
+            <div class="flex justify-between
+                        items-center mb-6">
+
+                <div>
+
+                    <h2 class="font-bold text-blue-950 text-lg">
+
+                        Activité académique
+
+                    </h2>
+
+                    <p class="text-sm text-gray-500">
+                        Évolution des inscriptions
+                    </p>
+
+                </div>
+
+                <select
+                    class="border rounded-lg px-3 py-2 text-sm">
+
+                    <option>2026</option>
+                    <option>2025</option>
+                    <option>2024</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- FAUX GRAPHIQUE -->
+
+            <div class="h-64 flex items-end
+                        gap-4 border-b border-l
+                        p-5">
+
+                <div class="flex-1 bg-blue-200
+                            rounded-t-xl h-[35%]"></div>
+
+                <div class="flex-1 bg-blue-300
+                            rounded-t-xl h-[48%]"></div>
+
+                <div class="flex-1 bg-blue-400
+                            rounded-t-xl h-[42%]"></div>
+
+                <div class="flex-1 bg-blue-500
+                            rounded-t-xl h-[60%]"></div>
+
+                <div class="flex-1 bg-blue-600
+                            rounded-t-xl h-[70%]"></div>
+
+                <div class="flex-1 bg-blue-700
+                            rounded-t-xl h-[82%]"></div>
+
+                <div class="flex-1 bg-yellow-500
+                            rounded-t-xl h-[92%]"></div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ACTIVITES RECENTES -->
+
+        <div class="bg-white rounded-2xl
+                    p-6 shadow-sm">
+
+            <h2 class="font-bold text-blue-950 text-lg mb-6">
+
+                Activités récentes
+
+            </h2>
+
+
+            <div class="space-y-5">
+
+
+                <div class="flex gap-3">
+
+                    <div class="w-9 h-9 rounded-full
+                                bg-green-100
+                                flex items-center justify-center">
+
+                        ✓
+
+                    </div>
+
+                    <div>
+
+                        <p class="text-sm font-semibold">
+                            Nouvelle inscription
+                        </p>
+
+                        <p class="text-xs text-gray-500">
+                            Il y a 15 minutes
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex gap-3">
+
+                    <div class="w-9 h-9 rounded-full
+                                bg-blue-100
+                                flex items-center justify-center">
+
+                        💰
+
+                    </div>
+
+                    <div>
+
+                        <p class="text-sm font-semibold">
+                            Paiement enregistré
+                        </p>
+
+                        <p class="text-xs text-gray-500">
+                            Il y a 32 minutes
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex gap-3">
+
+                    <div class="w-9 h-9 rounded-full
+                                bg-yellow-100
+                                flex items-center justify-center">
+
+                        📰
+
+                    </div>
+
+                    <div>
+
+                        <p class="text-sm font-semibold">
+                            Actualité publiée
+                        </p>
+
+                        <p class="text-xs text-gray-500">
+                            Il y a 1 heure
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex gap-3">
+
+                    <div class="w-9 h-9 rounded-full
+                                bg-purple-100
+                                flex items-center justify-center">
+
+                        📅
+
+                    </div>
+
+                    <div>
+
+                        <p class="text-sm font-semibold">
+                            Nouvel événement
+                        </p>
+
+                        <p class="text-xs text-gray-500">
+                            Il y a 2 heures
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- ACTIONS RAPIDES -->
+    <!-- ================================================= -->
+
+    <div class="mt-8">
+
+        <h2 class="text-xl font-bold
+                   text-blue-950 mb-5">
+
+            Actions rapides
+
+        </h2>
+
+
+        <div class="grid grid-cols-2 md:grid-cols-4
+                    lg:grid-cols-6 gap-4">
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    👨‍🎓
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Ajouter étudiant
+                </p>
+
+            </a>
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    💰
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Nouveau paiement
+                </p>
+
+            </a>
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    📰
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Publier actualité
+                </p>
+
+            </a>
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    📅
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Ajouter événement
+                </p>
+
+            </a>
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    📚
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Ajouter programme
+                </p>
+
+            </a>
+
+
+            <a href="#"
+               class="bg-white p-5 rounded-2xl
+                      shadow-sm hover:shadow-lg
+                      hover:-translate-y-1
+                      transition text-center">
+
+                <div class="text-3xl mb-3">
+                    📄
+                </div>
+
+                <p class="font-semibold text-sm">
+                    Ajouter document
+                </p>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- DERNIERES INSCRIPTIONS -->
+    <!-- ================================================= -->
+
+    <div class="bg-white rounded-2xl
+                shadow-sm mt-8 overflow-hidden">
+
+
+        <div class="p-6 flex justify-between
+                    items-center">
+
+            <div>
+
+                <h2 class="font-bold text-blue-950 text-lg">
+
+                    Dernières inscriptions
+
+                </h2>
+
+                <p class="text-sm text-gray-500">
+                    Les dernières demandes reçues
+                </p>
+
+            </div>
+
+            <a href="#"
+               class="text-sm font-semibold
+                      text-blue-700">
+
+                Voir tout →
+
+            </a>
+
+        </div>
+
+
+        <div class="overflow-x-auto">
+
+            <table class="w-full text-sm">
+
+                <thead class="bg-gray-50">
+
+                    <tr>
+
+                        <th class="text-left px-6 py-4">
+                            Étudiant
+                        </th>
+
+                        <th class="text-left px-6 py-4">
+                            Institution
+                        </th>
+
+                        <th class="text-left px-6 py-4">
+                            Filière
+                        </th>
+
+                        <th class="text-left px-6 py-4">
+                            Date
+                        </th>
+
+                        <th class="text-left px-6 py-4">
+                            Statut
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody class="divide-y">
+
+
+                    <tr>
+
+                        <td class="px-6 py-4 font-semibold">
+                            Jean Kabeya
+                        </td>
+
+                        <td class="px-6 py-4">
+                            ISTM
+                        </td>
+
+                        <td class="px-6 py-4">
+                            Soins généraux
+                        </td>
+
+                        <td class="px-6 py-4 text-gray-500">
+                            24/09/2026
+                        </td>
+
+                        <td class="px-6 py-4">
+
+                            <span class="bg-yellow-100
+                                         text-yellow-700
+                                         px-3 py-1 rounded-full
+                                         text-xs font-semibold">
+
+                                En attente
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td class="px-6 py-4 font-semibold">
+                            Marie Ilunga
+                        </td>
+
+                        <td class="px-6 py-4">
+                            ISP
+                        </td>
+
+                        <td class="px-6 py-4">
+                            Informatique
+                        </td>
+
+                        <td class="px-6 py-4 text-gray-500">
+                            24/09/2026
+                        </td>
+
+                        <td class="px-6 py-4">
+
+                            <span class="bg-green-100
+                                         text-green-700
+                                         px-3 py-1 rounded-full
+                                         text-xs font-semibold">
+
+                                Validée
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td class="px-6 py-4 font-semibold">
+                            Patrick Kalala
+                        </td>
+
+                        <td class="px-6 py-4">
+                            ISP
+                        </td>
+
+                        <td class="px-6 py-4">
+                            Mathématiques
+                        </td>
+
+                        <td class="px-6 py-4 text-gray-500">
+                            23/09/2026
+                        </td>
+
+                        <td class="px-6 py-4">
+
+                            <span class="bg-blue-100
+                                         text-blue-700
+                                         px-3 py-1 rounded-full
+                                         text-xs font-semibold">
+
+                                Dossier reçu
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+</main>
+
+</div>
+
+</div>
+
+
+
+<!-- ================================================= -->
+<!-- JAVASCRIPT -->
+<!-- ================================================= -->
+
+<script>
+
+function toggleSidebar() {
+
+    const sidebar =
+        document.getElementById('sidebar');
+
+    sidebar.classList.toggle('-translate-x-full');
+
+}
+
+</script>
+
+
+</body>
+</html>

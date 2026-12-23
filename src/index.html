@@ -5,636 +5,1639 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="./output.css" rel="stylesheet">
-    <title>El dorado Nursing</title>
+    <title>ISTM & ISP METHODISTE MULONGO</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.jpg class="w-20 h-20 object-contain">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
+         <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0B3A82",
+            secondary: "#D4A72C",
+          }
+        }
+      }
+    }
+  </script>
 </head>
 
 <body>
+    <!-- MENU ET SECTION HERO -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white shadow-md">
 
-    <div class="bg-gray-900  bg-[url('images/facc.jpg')] bg-cover bg-center bg-no-repeat h-140 opacity-100">
-        <header class="absolute inset-x-0 top-0 z-50   ">
-           <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8  ">
-                <div class="flex lg:flex-1">
-                    <a href="#" class="-m-1.5 p-1.5">
-                        <span class="sr-only">ISTM METHODISTE MULONGO</span>
-                        <img src="images/logo.png" alt="" class="h-20 w-auto dark:hidden" />
-                        <img src="images/logo.png" alt="" class="h-20 w-auto not-dark:hidden" />
+        <nav class="max-w-7xl mx-auto px-6">
+
+            <div class="h-20 flex items-center justify-between">
+
+                <!-- LOGO -->
+                <a href="#" class="flex items-center gap-3">
+
+                    <img src="images/logo.png" alt="Logo Université" class="w-20 h-20 object-contain">
+
+                    <div>
+                        <h1 class="text-xl font-extrabold text-blue-900">
+                            ISTM
+                        </h1>
+
+                        <p class="text-xs text-gray-500">
+                            MethodistE Mulongo
+                        </p>
+                    </div>
+
+                </a>
+
+
+                <!-- MENU DESKTOP -->
+                <div class="hidden lg:flex items-center gap-8">
+
+                    <a href="index.html" class="text-blue-900 font-semibold hover:text-yellow-500 transition">
+                        Accueil
                     </a>
-                </div>
-                <div class="flex lg:hidden">
-                    <button type="button" command="show-modal" commandfor="mobile-menu"
-                        class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700 dark:text-gray-200">
-                        <span class="sr-only">Open main menu</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
-                            aria-hidden="true" class="size-6">
-                            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
-                                stroke-linejoin="round" />
-                        </svg>
-                    </button>
-                </div>
-                <!-- MENU -->
-                <div class="hidden lg:flex lg:gap-x-12">
-                    <a href="index.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Accueil</a>
-                    <a href="actualites.html"
-                        class="text-sm/6 font-semibold text-gray-900 dark:text-white">Actualités</a>
-                    <a href="presentation.html"
-                        class="text-sm/6 font-semibold text-gray-900 dark:text-white">Présentation</a>
-                    <a href="admission.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Admission et
-                        programmes</a>
-                    <a href="facultes.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Facultés</a>
-                    
-                    <a href="resultat.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Resultats</a>
-                    <a href="bibliotheque.html"
-                        class="text-sm/6 font-semibold text-gray-900 dark:text-white">Bibliothèque</a>
+
+                    <a href="actualites.html" class="text-gray-700 hover:text-yellow-500 transition">
+                        Actualités
+                    </a>
+
+
+                    <a href="presentation.html" class="text-gray-700 hover:text-yellow-500 transition">
+                        À propos de Nous
+                    </a>
+
+                    <a href="admission.html" class="text-gray-700 hover:text-yellow-500 transition">
+                        Admission et Programme
+                    </a>
+
+                    <a href="facultes.html" class="text-gray-700 hover:text-yellow-500 transition">
+                        Facultés
+                    </a>
+
+                    <a href="bibliotheque.html" class="text-gray-700 hover:text-yellow-500 transition">
+                        bibliothèque
+                    </a>
+
                 </div>
 
-                <div class="hidden lg:flex lg:flex-1 lg:justify-end">
-                    <a href="portail.html" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Log in <span
-                            aria-hidden="true">&rarr;</span></a>
+
+                <!-- BOUTON INSCRIPTION -->
+                <div class="hidden lg:block">
+
+                    <a href="inscription.html" class="inline-flex items-center px-5 py-3
+                          bg-blue-900 text-white font-bold
+                          rounded-lg hover:bg-blue-800
+                          transition duration-300">
+
+                        Inscription
+
+                    </a>
+
                 </div>
-            </nav>
-            <el-dialog>
-                <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
-                    <div tabindex="0" class="fixed inset-0 focus:outline-none">
-                        <el-dialog-panel
-                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10 dark:bg-[url('images/facc.jpg')] bg-cover bg-center dark:sm:ring-gray-100/10">
-                            <div class="flex items-center justify-between">
-                                <a href="#" class="-m-1.5 p-1.5">
-                                    <span class="sr-only">El dorado nursing</span>
-                                    <img src="images/logo.png"
-                                        alt="" class="h-8 w-auto dark:hidden" />
-                                    <img src="images/logo.png"
-                                        alt="" class="h-8 w-auto not-dark:hidden" />
+
+
+                <!-- MOBILE BUTTON -->
+                <button id="menuBtn" class="lg:hidden text-blue-900" aria-label="Ouvrir le menu">
+
+                    <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+            <!-- MENU MOBILE -->
+            <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-100 py-4">
+
+                <div class="flex flex-col space-y-1">
+
+                    <a href="index.html" class="px-4 py-3 rounded-lg bg-blue-50
+                          text-blue-900 font-semibold">
+                        Accueil
+                    </a>
+
+                    <a href="actualites.html" class="px-4 py-3 rounded-lg
+                          text-gray-700 hover:bg-gray-50">
+                        Actualités
+                    </a>
+
+                    <a href="presentation.html" class="px-4 py-3 rounded-lg
+                          text-gray-700 hover:bg-gray-50">
+                        A propos de nous
+                    </a>
+
+                    <a href="programmes.html" class="px-4 py-3 rounded-lg
+                          text-gray-700 hover:bg-gray-50">
+                        Admission et Programme
+                    </a>
+
+                    <a href="facultes.html" class="px-4 py-3 rounded-lg
+                          text-gray-700 hover:bg-gray-50">
+                        Facultés
+                    </a>
+
+                    <a href="bibliotheque.html" class="px-4 py-3 rounded-lg
+                          text-gray-700 hover:bg-gray-50">
+                        Bibliothèque
+                    </a>
+
+                    <a href="inscription.html" class="mt-2 px-4 py-3 text-center
+                          bg-yellow-500 text-blue-950
+                          font-bold rounded-lg">
+                        Inscription
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+    <section id="hero" class="relative h-[650px] md:h-[720px] overflow-hidden">
+
+        <!-- SLIDES -->
+        <div id="heroSlides" class="absolute inset-0">
+
+            <!-- Slide 1 -->
+            <div class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-1000">
+                <img src="images/journee.jpg" alt="Université" class="w-full h-full object-cover">
+
+                <!-- Overlay -->
+                <div class="absolute inset-0 bg-slate-950/65"></div>
+
+                <div class="absolute inset-0 flex items-center">
+                    <div class="max-w-7xl mx-auto px-6 w-full">
+                        <div class="max-w-3xl text-white">
+
+                            <span class="inline-block mb-5 px-4 py-2 rounded-full
+                                     bg-yellow-500 text-slate-950 font-semibold text-sm">
+                                BIENVENUE À NOTRE UNIVERSITÉ
+                            </span>
+
+                            <h1 class="text-4xl md:text-6xl lg:text-7xl
+                                   font-extrabold leading-tight mb-6">
+                                Construisons ensemble
+                                <span class="text-yellow-400">l'avenir</span>
+                            </h1>
+
+                            <p class="text-lg md:text-xl text-gray-200
+                                  leading-relaxed mb-8 max-w-2xl">
+                                Une institution universitaire dédiée à l'excellence
+                                académique, à l'innovation et à la formation
+                                des leaders de demain.
+                            </p>
+
+                            <div class="flex flex-wrap gap-4">
+
+                                <a href="#admission" class="px-7 py-3.5 bg-yellow-500 hover:bg-yellow-400
+                                      text-slate-950 font-bold rounded-lg
+                                      transition duration-300">
+                                    S'inscrire maintenant
                                 </a>
-                                <button type="button" command="close" commandfor="mobile-menu"
-                                    class="-m-2.5 rounded-md p-2.5 text-gray-700 dark:text-gray-200">
-                                    <span class="sr-only">Close menu</span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                                        data-slot="icon" aria-hidden="true" class="size-6">
-                                        <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
-                                </button>
+
+                                <a href="#about" class="px-7 py-3.5 border border-white
+                                      hover:bg-white hover:text-slate-900
+                                      text-white font-bold rounded-lg
+                                      transition duration-300">
+                                    Découvrir l'université
+                                </a>
+
                             </div>
-                            <div class="mt-6 flow-root">
-                                <div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
-                                    <div class="space-y-2 py-6">
-                                        <a href="index.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-900 dark:text-white dark:hover:bg-white/5">Accueil</a>
-                                        <a href="actualites.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Actualités</a>
-                                        <a href="presentation.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Presentation</a>
-                                        <a href="programmes.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Admission
-                                            & Programmes</a>
-                                        <a href="facultes.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Facultés</a>
-                                        <a href="bibliotheque.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Bibliothèques</a>
-
-                                    </div>
-                                    <div class="py-6">
-                                        <a href="portail.html"
-                                            class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Log
-                                            in</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </el-dialog-panel>
+                        </div>
                     </div>
-                </dialog>
-            </el-dialog>
-        </header>
-
-        <div class="relative isolate px-6 pt-26 lg:px-8">
-            <div aria-hidden="true"
-                class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
-                <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
-                    class="relative left-[calc(50%-11rem)] aspect-1155/678 w-144.5 -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-288.75">
                 </div>
-            </div><br>
-            <br>
-            <section class="text-white ">
-                <div class="py-8 px-4 mx-auto text-center lg:py-26 lg:px-10">
-                    <a href="#"
-                        class="inline-flex justify-between items-center py-1 px-1 pr-4 mb-7 text-sm text-gray-700 bg-gray-100 rounded-full dark:bg-gray-800 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
-                        role="alert">
-                        <span class="text-xs bg-primary-600 rounded-full text-white px-4 py-1.5 mr-3">News</span> <span
-                            class="text-sm font-medium">L'Avenir c'est ici, car</span>
-                        <svg class="ml-2 w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path fill-rule="evenodd"
-                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
-                                clip-rule="evenodd"></path>
-                        </svg>
-                    </a>
-                    <h1
-                        class="mb-4 text-4xl font-bold tracking-tight leading-none text-gray-900 md:text-5xl lg:text-6xl dark:text-white">
-                       Choisir l'Excellence chez nous choisir</h1>
-                    <p class="mb-8 text-sm font-normal text-gray-100 lg:text-xl sm:px-10 xl:px-48 dark:text-gray-100">
-                       ISTM & ISP METHODISTE,  Cultivez votre savoir scientifique avec nous</p>
-
-
-                </div>
-            </section>
-        </div>
-    </div>
-
-    <!-- --------------------------------------- BIENVENUE ET PRESENTATION DES FACULTES---------------------------->
-
-
-    <section class="py-10 pt-20">
-        <div class="max-w-7xl mx-auto px-6">
-            <!-- Mot de bienvenue -->
-            <div class="text-center">
-
-                <h1 class="xl:text-5xl text-3xl font-bold text-slate-900">
-                   Decouvrez les meilleurs de nous
-                </h1>
-
-                <!-- Ligne -->
-                <div class="w-20 h-1 bg-blue-700 mx-auto mt-6 rounded"></div>
-
-                <!-- Description -->
-                <p class="max-w-screen mx-auto mt-8 xl:text-xl justify text-slate-600 leading-relaxed">
-                    Notre université offre un cadre d'apprentissage moderne et inclusif,
-                    favorisant l'excellence académique, la recherche scientifique et l'acquisition
-                    des compétences nécessaires pour réussir dans un monde en constante
-                    évolution. Ensemble, construisons votre avenir et celui de notre société.
-                </p>
-                <br><br>
-                <hr class="py-5">
-
             </div>
-            <!---------------------------------------------- FACULTES -------------------------------->
-            <div class=" mx-auto pt-6">
 
-                <!-- Titre -->
-                <div class="text-center mb-14">
-                    <h2 class="text-4xl font-bold text-gray-900">
-                        Nos Facultés
-                    </h2>
-                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
-                        Découvrez nos différentes facultés et filières de formation.
-                    </p>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+                <img src="images/conf.jpg" alt="Étudiants" class="w-full h-full object-cover">
+
+                <div class="absolute inset-0 bg-blue-950/65"></div>
+
+                <div class="absolute inset-0 flex items-center">
+                    <div class="max-w-7xl mx-auto px-6 w-full">
+                        <div class="max-w-3xl text-white">
+
+                            <span class="inline-block mb-5 px-4 py-2 rounded-full
+                                     bg-blue-500 text-white font-semibold text-sm">
+                                EXCELLENCE ACADÉMIQUE
+                            </span>
+
+                            <h2 class="text-4xl md:text-6xl lg:text-7xl
+                                   font-extrabold leading-tight mb-6">
+                                Le savoir au service
+                                <span class="text-blue-400">de l'avenir</span>
+                            </h2>
+
+                            <p class="text-lg md:text-xl text-gray-200
+                                  leading-relaxed mb-8 max-w-2xl">
+                                Des programmes de formation adaptés aux besoins
+                                du monde professionnel et aux défis de notre société.
+                            </p>
+
+                            <a href="#formations" class="inline-block px-7 py-3.5
+                                  bg-white text-blue-900 font-bold rounded-lg
+                                  hover:bg-blue-100 transition">
+                                Voir nos formations
+                            </a>
+
+                        </div>
+                    </div>
                 </div>
-
-                <!-- Grille 6 colonnes -->
-                <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-4">
-
-                    <!-- Soins génraux -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-auto bg-center group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/soins\ generaux');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Soins Généraux</h3>
-                        </div>
-                    </div>
-
-                    <!-- pédiatrie -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/pediatrie.jfif');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Pédiatrie</h3>
-                        </div>
-                    </div>
-
-                    <!-- sage femme -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/sagefemme.jfif');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Sage-Femme</h3>
-                        </div>
-                    </div>
-
-                  
-
-                    <!-- informatique -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/info.jfif');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Informatique</h3>
-                        </div>
-                    </div>
-                    <!-- francais langues -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/langues.jfif');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Francais Langues Africaines</h3>
-                        </div>
-                    </div>
-
-                  
-
-                     <!-- gestion -->
-                    <div class="relative h-40  overflow-hidden group">
-                        <div class="absolute inset-0 bg-center bg-cover group-hover:scale-110 transition-transform duration-500"
-                            style="background-image: url('images/gestion.jfif');">
-                        </div>
-                        <div class="absolute inset-0 bg-black/60"></div>
-                        <div class="relative h-full flex items-center justify-center text-center p-4">
-                            <h3 class="text-white font-semibold text-lg">Gestion et Administration des Institutions Scolaires et formation</h3>
-                        </div>
-                    </div>
-
-                </div>
-
             </div>
+
+
+            <!-- Slide 3 -->
+            <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+                <img src="images/collation.jpg" alt="Campus universitaire" class="w-full h-full object-cover">
+
+                <div class="absolute inset-0 bg-black/60"></div>
+
+                <div class="absolute inset-0 flex items-center">
+                    <div class="max-w-7xl mx-auto px-6 w-full">
+                        <div class="max-w-3xl text-white">
+
+                            <span class="inline-block mb-5 px-4 py-2 rounded-full
+                                     bg-green-600 text-white font-semibold text-sm">
+                                NOTRE CAMPUS
+                            </span>
+
+                            <h2 class="text-4xl md:text-6xl lg:text-7xl
+                                   font-extrabold leading-tight mb-6">
+                                Un environnement
+                                <span class="text-green-400">propice</span>
+                                à l'apprentissage
+                            </h2>
+
+                            <p class="text-lg md:text-xl text-gray-200
+                                  leading-relaxed mb-8 max-w-2xl">
+                                Découvrez un campus dynamique où étudiants,
+                                enseignants et chercheurs travaillent ensemble.
+                            </p>
+
+                            <a href="#campus" class="inline-block px-7 py-3.5
+                                  bg-green-600 hover:bg-green-500
+                                  text-white font-bold rounded-lg transition">
+                                Découvrir le campus
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
+
+        <!-- PREVIOUS BUTTON -->
+        <button id="prevBtn" class="absolute left-5 top-1/2 -translate-y-1/2
+               w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm
+               hover:bg-white/40 text-white text-2xl
+               flex items-center justify-center transition z-20">
+            ‹
+        </button>
+
+
+        <!-- NEXT BUTTON -->
+        <button id="nextBtn" class="absolute right-5 top-1/2 -translate-y-1/2
+               w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm
+               hover:bg-white/40 text-white text-2xl
+               flex items-center justify-center transition z-20">
+            ›
+        </button>
+
+
+        <!-- INDICATORS -->
+        <div id="indicators" class="absolute bottom-10 left-1/2 -translate-x-1/2
+                flex gap-3 z-20">
+
+            <button class="indicator w-10 h-2 rounded-full bg-yellow-400
+                       transition-all duration-300"></button>
+
+            <button class="indicator w-3 h-2 rounded-full bg-white/50
+                       transition-all duration-300"></button>
+
+            <button class="indicator w-3 h-2 rounded-full bg-white/50
+                       transition-all duration-300"></button>
+
+        </div>
+
+
+        <!-- SCROLL DOWN -->
+        <div class="absolute bottom-8 right-8 hidden md:flex
+                flex-col items-center text-white z-20">
+
+            <span class="text-xs uppercase tracking-widest mb-2">
+                Explorer
+            </span>
+
+            <div class="w-6 h-10 border-2 border-white/70 rounded-full
+                    flex justify-center pt-2">
+
+                <div class="w-1 h-2 bg-white rounded-full animate-bounce"></div>
+
+            </div>
+
+        </div>
 
     </section>
 
-    <!-- --------------------------------------SLOGAN------------------------------>
+
+    <!-- ---------------------------------------PRESENTATION DES FACULTES---------------------------->
 
 
-    <section class="bg-blue-300 text-black">
-        <div class=" gap-16 items-center py-8 px-4 mx-auto max-w-screen-xl  lg:py-16 lg:px-6">
-            <div class="font-light text-gray-900 sm:text-lg dark:text-gray-400">
-                <h2 class="mb-4 text-4xl text-center tracking-tight font-extrabold text-gray-900 dark:text-gray-900">
-                    Excellence •
-                    <b class="text-red-700">Innovation •</b>  <b class="text-white text-shadow-éxs text-shadow-amber-900">Leadership</b>
+    <section class="py-14 bg-white">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex items-center justify-between mb-7">
+
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-950">
+                    Nos facultés
                 </h2>
-                <p class="mb-4 text-center mt-10 text-bold text-gray-800 ">
-                    Notre université offre un cadre d'apprentissage moderne et inclusif, favorisant l'excellence
-                    académique, la recherche scientifique et l'acquisition des compétences nécessaires pour réussir dans
-                    un monde en constante évolution. Ensemble, construisons votre avenir et celui de notre société.e.
-                </p>
-                <div class="flex justify-center">
-                    <button
-                        class="inline-flex text-white text-bold bg-indigo-500 border-0 py-2 px-20 focus:outline-none hover:bg-red-600 rounded-xl text-lg">
-                        <a href="inscription.html">S'inscire</a></button>
-                </div>
+
+                <a href="facultes.html" class="hidden sm:flex items-center gap-2
+                       text-blue-600 font-semibold
+                       hover:text-yellow-500
+                       transition-colors duration-300">
+                    Voir toutes les facultés
+
+                    <span class="text-2xl leading-none">
+                        →
+                    </span>
+                </a>
+
+            </div>
+
+
+            <!-- =====================================================
+             GRILLE DES FACULTÉS
+        ====================================================== -->
+            <div class="grid
+                    grid-cols-2
+                    sm:grid-cols-2
+                    lg:grid-cols-3
+                    xl:grid-cols-5
+                    gap-5">
+
+                <article class="group bg-white rounded-lg overflow-hidden border border-gray-100                      shadow-sm
+                       hover:shadow-xl
+                       transition-all duration-300
+                       hover:-translate-y-1">
+
+                    <!-- IMAGE -->
+                    <div class="h-28 overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=800&q=85"
+                            alt="Sciences de la santé" class="w-full h-200 object-cover
+                               group-hover:scale-105
+                               transition-transform duration-500">
+
+                    </div>
+
+
+                    <!-- CONTENU -->
+                    <div class="p-4">
+
+                        <h3 class="text-lg font-bold
+                               text-blue-950
+                               leading-tight
+                               mb-2">
+                            Sciences de la santé
+                        </h3>
+
+
+                        <p class="text-gray-500
+                               text-sm
+                               leading-5
+                               min-h-[80px]">
+                            Soins généraux, Pédiatrie,
+                            Sage-femme, Laboratoire,
+                            Nutrition
+                        </p>
+
+
+                        <a href="facultes/sciences-sante.html" class="inline-flex
+                               items-center
+                               gap-2
+                               mt-3
+                               text-blue-600
+                               font-bold
+                               text-sm
+                               hover:text-yellow-500
+                               transition-colors">
+                            Découvrir
+
+                            <span class="text-xl">
+                                →
+                            </span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="group bg-white
+                       rounded-lg
+                       overflow-hidden
+                       border border-gray-100
+                       shadow-sm
+                       hover:shadow-xl
+                       transition-all duration-300
+                       hover:-translate-y-1">
+
+                    <div class="h-28 overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=85"
+                            alt="Informatique de gestion" class="w-full h-full object-cover
+                               group-hover:scale-105
+                               transition-transform duration-500">
+
+                    </div>
+
+
+                    <div class="p-4">
+
+                        <h3 class="text-lg font-bold
+                               text-blue-950
+                               leading-tight
+                               mb-2">
+                            Informatique de gestion
+                        </h3>
+
+
+                        <p class="text-gray-500
+                               text-sm
+                               leading-5
+                               min-h-[80px]">
+                            Informatique, Gestion,
+                            Nouvelles technologies
+                        </p>
+
+
+                        <a href="facultes/informatique.html" class="inline-flex
+                               items-center
+                               gap-2
+                               mt-3
+                               text-blue-600
+                               font-bold
+                               text-sm
+                               hover:text-yellow-500
+                               transition-colors">
+                            Découvrir
+                            <span class="text-xl">→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="group bg-white
+                       rounded-lg
+                       overflow-hidden
+                       border border-gray-100
+                       shadow-sm
+                       hover:shadow-xl
+                       transition-all duration-300
+                       hover:-translate-y-1">
+
+                    <div class="h-28 overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=85"
+                            alt="Français et langues africaines" class="w-full h-full object-cover
+                               group-hover:scale-105
+                               transition-transform duration-500">
+
+                    </div>
+
+
+                    <div class="p-4">
+
+                        <h3 class="text-lg font-bold
+                               text-blue-950
+                               leading-tight
+                               mb-2">
+                            Français &amp; Langues africaines
+                        </h3>
+
+
+                        <p class="text-gray-500
+                               text-sm
+                               leading-5
+                               min-h-[80px]">
+                            Lettres, Langues,
+                            Communication
+                        </p>
+
+
+                        <a href="facultes/francais-langues-africaines.html" class="inline-flex
+                               items-center
+                               gap-2
+                               mt-3
+                               text-blue-600
+                               font-bold
+                               text-sm
+                               hover:text-yellow-500
+                               transition-colors">
+                            Découvrir
+                            <span class="text-xl">→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="group bg-white
+                       rounded-lg
+                       overflow-hidden
+                       border border-gray-100
+                       shadow-sm
+                       hover:shadow-xl
+                       transition-all duration-300
+                       hover:-translate-y-1">
+
+                    <div class="h-28 overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=85"
+                            alt="Anglais et cultures africaines" class="w-full h-full object-cover
+                               group-hover:scale-105
+                               transition-transform duration-500">
+
+                    </div>
+
+
+                    <div class="p-4">
+
+                        <h3 class="text-lg font-bold
+                               text-blue-950
+                               leading-tight
+                               mb-2">
+                            Anglais &amp; Cultures africaines
+                        </h3>
+
+
+                        <p class="text-gray-500
+                               text-sm
+                               leading-5
+                               min-h-[80px]">
+                            Langues, Cultures,
+                            Relations internationales
+                        </p>
+
+
+                        <a href="facultes/anglais-cultures-africaines.html" class="inline-flex
+                               items-center
+                               gap-2
+                               mt-3
+                               text-blue-600
+                               font-bold
+                               text-sm
+                               hover:text-yellow-500
+                               transition-colors">
+                            Découvrir
+                            <span class="text-xl">→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="group bg-white
+                       rounded-lg
+                       overflow-hidden
+                       border border-gray-100
+                       shadow-sm
+                       hover:shadow-xl
+                       transition-all duration-300
+                       hover:-translate-y-1">
+
+                    <div class="h-28 overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=85"
+                            alt="Sciences de l'éducation" class="w-full h-full object-cover
+                               group-hover:scale-105
+                               transition-transform duration-500">
+
+                    </div>
+
+
+                    <div class="p-4">
+
+                        <h3 class="text-lg font-bold
+                               text-blue-950
+                               leading-tight
+                               mb-2">
+                            Sciences de l'éducation
+                        </h3>
+
+
+                        <p class="text-gray-500
+                               text-sm
+                               leading-5
+                               min-h-[80px]">
+                            Mathématiques, Pédagogie,
+                            Gestion scolaire
+                        </p>
+
+
+                        <a href="facultes/sciences-education.html" class="inline-flex
+                               items-center
+                               gap-2
+                               mt-3
+                               text-blue-600
+                               font-bold
+                               text-sm
+                               hover:text-yellow-500
+                               transition-colors">
+                            Découvrir
+                            <span class="text-xl">→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="mt-7 text-center sm:hidden">
+
+                <a href="facultes.html" class="inline-flex items-center gap-2
+                       text-blue-600
+                       font-semibold">
+                    Voir toutes les facultés
+                    <span>→</span>
+                </a>
+
             </div>
 
         </div>
+
     </section>
+
+    <!-- --------------------------------------EFFECTIF------------------------------>
+   
+    <div class="border-b border-gray-100  ">
+
+        <div class="py-10">
+
+            <div class="grid grid-cols-2 md:grid-cols-4">
+
+                <!-- PROGRAMMES -->
+                <div class="flex items-center justify-center
+                            gap-4
+                            py-5
+                            md:py-6
+                            border-r border-gray-100">
+
+                    <div class="flex-shrink-0
+                                text-yellow-500">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 3L2 8l10 5 8-4v6h2V8L12 3z" />
+                            <path d="M5 11.5V16c0 1.5 3.1 4 7 4s7-2.5 7-4v-4.5l-7 3.5-7-3.5z" />
+                        </svg>
+                    </div>
+
+                    <div>
+                        <div class="text-2xl md:text-3xl
+                                    font-bold
+                                    text-blue-950">
+                            15+
+                        </div>
+
+                        <div class="text-xs md:text-sm text-gray-500">
+                            Programmes
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ÉTUDIANTS -->
+                <div class="flex items-center justify-center
+                            gap-4
+                            py-5
+                            md:py-6
+                            md:border-r
+                            border-gray-100">
+
+                    <div class="text-yellow-500">
+
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-2.99 1.34-2.99 3S14.34 11 16 11z" />
+                            <path d="M8 11c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5.01 6.34 5.01 8 6.34 11 8 11z" />
+                            <path d="M8 13c-2.33 0-7 1.17-7 3.5V19h14v-2.5C15 14.17 10.33 13 8 13z" />
+                            <path
+                                d="M16 13c-.29 0-.62.02-.97.05 1.16.84 1.97 1.91 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+                        </svg>
+
+                    </div>
+
+                    <div>
+                        <div class="text-2xl md:text-3xl
+                                    font-bold
+                                    text-blue-950">
+                            500+
+                        </div>
+
+                        <div class="text-xs md:text-sm text-gray-500">
+                            Étudiants
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ENSEIGNANTS -->
+                <div class="flex items-center justify-center
+                            gap-4
+                            py-5
+                            md:py-6
+                            border-r-0
+                            md:border-r
+                            border-gray-100">
+
+                    <div class="text-yellow-500">
+
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" />
+                            <path d="M4 21c0-3.31 3.58-6 8-6s8 2.69 8 6H4z" />
+                            <path d="M12 14l1.5 2.5L12 21l-1.5-4.5L12 14z" />
+                        </svg>
+
+                    </div>
+
+                    <div>
+                        <div class="text-2xl md:text-3xl
+                                    font-bold
+                                    text-blue-950">
+                            30+
+                        </div>
+
+                        <div class="text-xs md:text-sm text-gray-500">
+                            Enseignants
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- TAUX DE RÉUSSITE -->
+                <div class="flex items-center justify-center
+                            gap-4
+                            py-5
+                            md:py-6">
+
+                    <div class="text-yellow-500">
+
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9" stroke-width="2" />
+
+                            <path stroke-linecap="round" stroke-width="2" d="M12 7v5l3 2" />
+
+                            <path stroke-linecap="round" stroke-width="2" d="M7 3l-2 2M17 3l2 2" />
+
+                        </svg>
+
+                    </div>
+
+                    <div>
+                        <div class="text-2xl md:text-3xl
+                                    font-bold
+                                    text-blue-950">
+                            95%
+                        </div>
+
+                        <div class="text-xs md:text-sm text-gray-500">
+                            Taux de réussite
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
     <!------------------------------------- ACTUALITES ET EVENEMENTS------->
 
-    <section class="py-20 bg-gray-50">
+    <section class="py-16 bg-white">
+
         <div class="max-w-7xl mx-auto px-6">
 
-            <!-- Titre -->
-            <div class="text-center mb-14">
-                <h2 class="text-4xl font-bold text-gray-900">
-                    Actualités et Événements
-                </h2>
-                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
-                    Restez informés des activités académiques, conférences, séminaires et événements organisés par notre
-                    institution.
-                </p>
-            </div>
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-10">
 
-            <!-- Grille des événements -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
-                <!-- Dernières actualités -->
-                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
-                    <img src="images/collation.jpg" alt="Actualités" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <span class="text-sm text-blue-600 font-medium">
+                <div class="xl:col-span-8">
+
+                    <!-- HEADER -->
+                    <div class="flex items-center justify-between mb-6">
+
+                        <h2 class="text-3xl md:text-4xl font-bold text-blue-950">
                             Dernières actualités
-                        </span>
-                        <h3 class="mt-2 text-xl font-semibold">
-                            Collation des grades 2025-2025
-                        </h3>
-                        <p class="mt-3 text-gray-600 text-sm">
-                            Découvrez les nouveautés et les perspectives pour cette nouvelle année universitaire.
-                        </p>
-                    </div>
-                </div>
+                        </h2>
 
-                <!-- Conférences -->
-                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
-                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2" alt="Conférences"
-                        class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <span class="text-sm text-green-600 font-medium">
-                            Conférences
-                        </span>
-                        <h3 class="mt-2 text-xl font-semibold">
-                            Innovation et technologies émergentes
-                        </h3>
-                        <p class="mt-3 text-gray-600 text-sm">
-                            Une rencontre avec des experts pour explorer les tendances technologiques actuelles.
-                        </p>
-                    </div>
-                </div>
+                        <a href="actualites.html" class="hidden sm:flex items-center gap-2
+                              text-blue-600 font-semibold
+                              hover:text-yellow-500 transition">
 
-                <!-- Séminaires -->
-                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
-                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978" alt="Séminaires"
-                        class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <span class="text-sm text-orange-600 font-medium">
-                            Séminaires
-                        </span>
-                        <h3 class="mt-2 text-xl font-semibold">
-                            Leadership et gestion de projets
-                        </h3>
-                        <p class="mt-3 text-gray-600 text-sm">
-                            Développez vos compétences managériales grâce à des ateliers interactifs.
-                        </p>
-                    </div>
-                </div>
+                            Voir toutes les actualités
 
-                <!-- Journées portes ouvertes -->
-                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
-                    <img src="images/fac.jpg" alt="Portes ouvertes" class="w-full h-48 object-cover" />
-                    <div class="p-6">
-                        <span class="text-sm text-red-600 font-medium">
-                            Journées portes ouvertes
-                        </span>
-                        <h3 class="mt-2 text-xl font-semibold">
-                            Découvrez notre campus
-                        </h3>
-                        <p class="mt-3 text-gray-600 text-sm">
-                            Visitez les installations et échangez avec les enseignants et étudiants.
-                        </p>
-                    </div>
-                </div>
+                            <span class="text-xl">
+                                →
+                            </span>
 
-            </div>
- 
-        </div>
-    </section>
-  <!-- -------------------------------------CALENDRIER EVENEMENTIEL-------------------------- -->
-    <section class="py-10 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-6">
-
-            <!-- Titre -->
-            <div class="text-center mb-12">
-                <span class="text-blue-600 font-semibold uppercase">
-                    Calendrier des événements
-                </span>
-
-                <h2 class="text-4xl font-bold text-gray-800 mt-3">
-                    Nos prochains événements
-                </h2>
-
-                <p class="text-gray-600 mt-4 max-w-3xl mx-auto">
-                    Participez aux conférences, journées scientifiques,
-                    cérémonies académiques et activités culturelles organisées
-                    par notre université.
-                </p>
-            </div>
-
-            <!-- Événements -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-
-                <!-- Événement 1 -->
-                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
-
-                    <div class="relative">
-                        <img src="images/ESU.jpg" class="w-full h-48 object-cover">
-
-                        <div class="absolute top-4 left-4 bg-blue-600 text-white rounded-lg px-4 py-2 text-center">
-                            <div class="text-2xl font-bold">25</div>
-                            <div class="text-xs uppercase">Juin</div>
-                        </div>
-                    </div>
-
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold">
-                            Journée Scientifique
-                        </h3>
-
-                        <p class="text-gray-600 mt-3">
-                            Présentation des travaux de recherche et innovations des étudiants.
-                        </p>
-
-                        <div class="mt-4 text-sm text-gray-500">
-                            📍 Campus principal
-                        </div>
-
-                        <div class="text-sm text-gray-500">
-                            🕘 09h00
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Événement 2 -->
-                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
-
-                    <div class="relative">
-                        <img src="images/journee.jpg" class="w-full h-48 object-cover">
-
-                        <div class="absolute top-4 left-4 bg-green-600 text-white rounded-lg px-4 py-2 text-center">
-                            <div class="text-2xl font-bold">05</div>
-                            <div class="text-xs uppercase">Juil</div>
-                        </div>
-                    </div>
-
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold">
-                            Conférence Internationale
-                        </h3>
-
-                        <p class="text-gray-600 mt-3">
-                            Rencontres et échanges avec des chercheurs invités.
-                        </p>
-
-                        <div class="mt-4 text-sm text-gray-500">
-                            📍 Amphithéâtre
-                        </div>
-
-                        <div class="text-sm text-gray-500">
-                            🕙 10h00
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Événement 3 -->
-                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
-
-                    <div class="relative">
-                        <img src="images/ESU.jpg" class="w-full h-48 object-cover">
-
-                        <div class="absolute top-4 left-4 bg-red-600 text-white rounded-lg px-4 py-2 text-center">
-                            <div class="text-2xl font-bold">15</div>
-                            <div class="text-xs uppercase">Juil</div>
-                        </div>
-                    </div>
-
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold">
-                            Festival Culturel
-                        </h3>
-
-                        <p class="text-gray-600 mt-3">
-                            Expositions, musique et valorisation du patrimoine culturel.
-                        </p>
-
-                        <div class="mt-4 text-sm text-gray-500">
-                            📍 Esplanade
-                        </div>
-
-                        <div class="text-sm text-gray-500">
-                            🕒 15h00
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Événement 4 -->
-                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
-
-                    <div class="relative">
-                        <img src="images/collation.jpg" class="w-full h-48 object-cover">
-
-                        <div class="absolute top-4 left-4 bg-purple-600 text-white rounded-lg px-4 py-2 text-center">
-                            <div class="text-2xl font-bold">30</div>
-                            <div class="text-xs uppercase">Aout</div>
-                        </div>
-                    </div>
-
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold">
-                            Cérémonie de Collation
-                        </h3>
-
-                        <p class="text-gray-600 mt-3">
-                            Remise officielle des diplômes aux lauréats de l'année académique.
-                        </p>
-
-                        <div class="mt-4 text-sm text-gray-500">
-                            📍 Grande salle
-                        </div>
-
-                        <div class="text-sm text-gray-500">
-                            🕑 14h00
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Bouton -->
-            <div class="text-center mt-12">
-                <a href="#"
-                    class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
-                    Voir tous les événements
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ----------------------------------EVENEMENTSN--------------------->
-
-    <section class="bg-white py-10">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-2 gap-10 items-center">
-
-                <!-- Image de l'événement -->
-                <div>
-                    <img src="images/hero.jfif" alt="Conférence Tech 2026"
-                        class="w-full h-[600px] object-cover rounded-2xl shadow-lg" />
-                </div>
-
-                <!-- Informations -->
-                <div class="-mt-5 ">
-
-                    <h2 class="mt-4 text-4xl font-bold text-gray-900">
-                        Journée Portes Ouvertes 2027
-                    </h2>
-
-                    <p class="mt-6 text-gray-600 leading-relaxed text-justify">
-                        Rejoignez les experts de l'industrie pour découvrir les dernières
-                        innovations technologiques, assister à des conférences inspirantes et
-                        développer votre réseau professionnel.
-                    </p>
-
-                    <p class="mt-6 text-gray-600 leading-relaxed text-justify">
-                        Rejoignez les experts de l'industrie pour découvrir les dernières
-                        innovations technologiques, assister à des conférences inspirantes et
-                        développer votre réseau professionnel.
-                    </p>
-
-                    <!-- Détails -->
-                    <div class="mt-8 space-y-4">
-                        <div class="flex items-center gap-3">
-                            <span class="text-xl">📅</span>
-                            <span class="text-gray-700">15 Janvier 2027</span>
-                        </div>
-
-                        <div class="flex items-center gap-3">
-                            <span class="text-xl">⏰</span>
-                            <span class="text-gray-700">09h00 - 14h00</span>
-                        </div>
-
-                        <div class="flex items-center gap-3">
-                            <span class="text-xl">📍</span>
-                            <span class="text-gray-700">Colline du savoir, Mulongo</span>
-                        </div>
-
-                        <div class="flex items-center gap-3">
-                            <span class="text-xl">🎟️</span>
-                            <span class="text-gray-700">Entrée : Gratuite</span>
-                        </div>
-                    </div>
-
-                    <!-- Bouton -->
-                    <div class="mt-10">
-                        <a href="#"
-                            class="inline-block px-8 py-4 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition">
-                            Participer à l'événement
                         </a>
+
                     </div>
+
+
+                    <!-- =========================
+                     CARTES ACTUALITÉS
+                ========================== -->
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+
+
+                        <!-- =============================================
+                         ACTUALITÉ 1
+                    ============================================== -->
+                        <article class="group bg-white
+                               border border-gray-100
+                               rounded-xl
+                               overflow-hidden
+                               shadow-sm
+                               hover:shadow-xl
+                               transition-all duration-300">
+
+                            <!-- IMAGE -->
+                            <div class="h-40 overflow-hidden">
+
+                                <img src="images/fac.jpg" alt="Ouverture de l'année académique" class="w-full h-full object-cover
+                                       group-hover:scale-105
+                                       transition-transform duration-500">
+
+                            </div>
+
+
+                            <!-- CONTENU -->
+                            <div class="p-5">
+
+                                <!-- META -->
+                                <div class="flex items-center justify-between gap-2 mb-4">
+
+                                    <span class="inline-flex
+                                           px-3 py-1.5
+                                           rounded-md
+                                           bg-orange-100
+                                           text-orange-700
+                                           text-xs
+                                           font-semibold">
+                                        Institutionnel
+                                    </span>
+
+
+                                    <span class="flex items-center gap-1.5
+                                           text-gray-500
+                                           text-xs
+                                           whitespace-nowrap">
+
+                                        <!-- calendrier -->
+                                        <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M8 7V3m8 4V3m-9 8h10M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z" />
+                                        </svg>
+
+                                        15 Octobre 2026
+
+                                    </span>
+
+                                </div>
+
+
+                                <!-- TITRE -->
+                                <h3 class="text-xl font-bold
+                                       text-blue-950
+                                       leading-tight
+                                       min-h-[58px]
+                                       group-hover:text-blue-700
+                                       transition">
+                                    Ouverture de l'année
+                                    académique 2026-2027
+                                </h3>
+
+
+                                <!-- LIEN -->
+                                <a href="#" class="inline-flex items-center gap-2
+                                       mt-6
+                                       text-blue-600
+                                       font-semibold
+                                       text-sm
+                                       hover:text-yellow-500
+                                       transition">
+                                    Lire la suite
+                                    <span class="text-xl">→</span>
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- =============================================
+                         ACTUALITÉ 2
+                    ============================================== -->
+                        <article class="group bg-white
+                               border border-gray-100
+                               rounded-xl
+                               overflow-hidden
+                               shadow-sm
+                               hover:shadow-xl
+                               transition-all duration-300">
+
+                            <!-- IMAGE -->
+                            <div class="h-40 overflow-hidden">
+
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=85"
+                                    alt="Activités des associations étudiantes" class="w-full h-full object-cover
+                                       group-hover:scale-105
+                                       transition-transform duration-500">
+
+                            </div>
+
+
+                            <div class="p-5">
+
+                                <!-- META -->
+                                <div class="flex items-center justify-between gap-2 mb-4">
+
+                                    <span class="inline-flex
+                                           px-3 py-1.5
+                                           rounded-md
+                                           bg-red-100
+                                           text-red-600
+                                           text-xs
+                                           font-semibold">
+                                        Vie étudiante
+                                    </span>
+
+
+                                    <span class="flex items-center gap-1.5
+                                           text-gray-500
+                                           text-xs
+                                           whitespace-nowrap">
+
+                                        <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M8 7V3m8 4V3m-9 8h10M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z" />
+                                        </svg>
+
+                                        18 sept. 2026
+
+                                    </span>
+
+                                </div>
+
+
+                                <h3 class="text-xl font-bold
+                                       text-blue-950
+                                       leading-tight
+                                       min-h-[58px]
+                                       group-hover:text-blue-700
+                                       transition">
+                                    Activités des associations
+                                    étudiantes
+                                </h3>
+
+
+                                <a href="#" class="inline-flex items-center gap-2
+                                       mt-6
+                                       text-blue-600
+                                       font-semibold
+                                       text-sm
+                                       hover:text-yellow-500
+                                       transition">
+                                    Lire la suite
+                                    <span class="text-xl">→</span>
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- =============================================
+                         ACTUALITÉ 3
+                    ============================================== -->
+                        <article class="group bg-white
+                               border border-gray-100
+                               rounded-xl
+                               overflow-hidden
+                               shadow-sm
+                               hover:shadow-xl
+                               transition-all duration-300">
+
+                            <!-- IMAGE -->
+                            <div class="h-40 overflow-hidden">
+
+                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=85"
+                                    alt="Conférence scientifique" class="w-full h-full object-cover
+                                       group-hover:scale-105
+                                       transition-transform duration-500">
+
+                            </div>
+
+
+                            <div class="p-5">
+
+                                <!-- META -->
+                                <div class="flex items-center justify-between gap-2 mb-4">
+
+                                    <span class="inline-flex
+                                           px-3 py-1.5
+                                           rounded-md
+                                           bg-yellow-100
+                                           text-yellow-700
+                                           text-xs
+                                           font-semibold">
+                                        Recherche
+                                    </span>
+
+
+                                    <span class="flex items-center gap-1.5
+                                           text-gray-500
+                                           text-xs
+                                           whitespace-nowrap">
+
+                                        <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M8 7V3m8 4V3m-9 8h10M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z" />
+                                        </svg>
+
+                                        15 sept. 2026
+
+                                    </span>
+
+                                </div>
+
+
+                                <h3 class="text-xl font-bold
+                                       text-blue-950
+                                       leading-tight
+                                       min-h-[58px]
+                                       group-hover:text-blue-700
+                                       transition">
+                                    Conférence scientifique sur
+                                    l'innovation
+                                </h3>
+
+
+                                <a href="#" class="inline-flex items-center gap-2
+                                       mt-6
+                                       text-blue-600
+                                       font-semibold
+                                       text-sm
+                                       hover:text-yellow-500
+                                       transition">
+                                    Lire la suite
+                                    <span class="text-xl">→</span>
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- LIEN MOBILE -->
+                    <div class="mt-6 sm:hidden">
+
+                        <a href="actualites.html" class="flex items-center justify-center gap-2
+                               text-blue-600
+                               font-semibold">
+                            Voir toutes les actualités →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================================================
+                 COLONNE DROITE : AGENDA
+            ====================================================== -->
+                <div class="xl:col-span-4">
+
+                    <!-- HEADER -->
+                    <div class="flex items-center justify-between mb-6">
+
+                        <h2 class="text-xl md:text-2xl font-bold text-blue-950">
+                            Agenda universitaire
+                        </h2>
+
+                        <a href="agenda.html" class="hidden sm:flex items-center gap-2
+                               text-blue-600
+                               font-semibold
+                               whitespace-nowrap
+                               hover:text-yellow-500 transition">
+                            Voir l'agenda
+                            <span class="text-xl">→</span>
+                        </a>
+
+                    </div>
+
+
+                    <!-- AGENDA CARD -->
+                    <div class="bg-white
+                           border border-gray-100
+                           rounded-xl
+                           shadow-sm
+                           overflow-hidden
+                           p-4">
+
+
+                        <!-- =============================================
+                         EVENT 1
+                    ============================================== -->
+                        <div class="flex items-center gap-5
+                               py-4
+                               border-b border-gray-100">
+
+                            <!-- DATE -->
+                            <div class="flex-shrink-0
+                                   w-[72px]
+                                   h-[72px]
+                                   rounded-xl
+                                   bg-yellow-50
+                                   flex flex-col
+                                   items-center
+                                   justify-center">
+
+                                <span class="text-3xl
+                                       font-bold
+                                       text-yellow-600
+                                       leading-none">
+                                    25
+                                </span>
+
+                                <span class="text-xs
+                                       font-bold
+                                       text-yellow-600
+                                       uppercase
+                                       mt-1">
+                                    SEPT
+                                </span>
+
+                            </div>
+
+
+                            <!-- INFOS -->
+                            <div>
+
+                                <h3 class="font-bold
+                                       text-blue-950
+                                       text-base
+                                       md:text-lg">
+                                    Conférence scientifique
+                                </h3>
+
+                                <div class="flex items-center gap-2
+                                       mt-2
+                                       text-gray-500
+                                       text-sm">
+
+                                    <!-- localisation -->
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 21s8-4.35 8-10a8 8 0 10-16 0c0 5.65 8 10 8 10z" />
+
+                                        <circle cx="12" cy="11" r="2.5" />
+
+                                    </svg>
+
+                                    Amphithéâtre
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- =============================================
+                         EVENT 2
+                    ============================================== -->
+                        <div class="flex items-center gap-5
+                               py-4
+                               border-b border-gray-100">
+
+                            <div class="flex-shrink-0
+                                   w-[72px]
+                                   h-[72px]
+                                   rounded-xl
+                                   bg-yellow-50
+                                   flex flex-col
+                                   items-center
+                                   justify-center">
+
+                                <span class="text-3xl
+                                       font-bold
+                                       text-yellow-600
+                                       leading-none">
+                                    30
+                                </span>
+
+                                <span class="text-xs
+                                       font-bold
+                                       text-yellow-600
+                                       uppercase
+                                       mt-1">
+                                    SEPT
+                                </span>
+
+                            </div>
+
+
+                            <div>
+
+                                <h3 class="font-bold
+                                       text-blue-950
+                                       text-base
+                                       md:text-lg">
+                                    Défense des mémoires
+                                </h3>
+
+                                <div class="flex items-center gap-2
+                                       mt-2
+                                       text-gray-500
+                                       text-sm">
+
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 21s8-4.35 8-10a8 8 0 10-16 0c0 5.65 8 10 8 10z" />
+
+                                        <circle cx="12" cy="11" r="2.5" />
+
+                                    </svg>
+
+                                    Campus universitaire
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- =============================================
+                         EVENT 3
+                    ============================================== -->
+                        <div class="flex items-center gap-5
+                               py-4">
+
+                            <div class="flex-shrink-0
+                                   w-[72px]
+                                   h-[72px]
+                                   rounded-xl
+                                   bg-yellow-50
+                                   flex flex-col
+                                   items-center
+                                   justify-center">
+
+                                <span class="text-3xl
+                                       font-bold
+                                       text-yellow-600
+                                       leading-none">
+                                    05
+                                </span>
+
+                                <span class="text-xs
+                                       font-bold
+                                       text-yellow-600
+                                       uppercase
+                                       mt-1">
+                                    OCT
+                                </span>
+
+                            </div>
+
+
+                            <div>
+
+                                <h3 class="font-bold
+                                       text-blue-950
+                                       text-base
+                                       md:text-lg">
+                                    Rentrée académique
+                                </h3>
+
+                                <div class="flex items-center gap-2
+                                       mt-2
+                                       text-gray-500
+                                       text-sm">
+
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 21s8-4.35 8-10a8 8 0 10-16 0c0 5.65 8 10 8 10z" />
+
+                                        <circle cx="12" cy="11" r="2.5" />
+
+                                    </svg>
+
+                                    Campus universitaire
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LIEN MOBILE -->
+                    <div class="mt-6 sm:hidden">
+
+                        <a href="agenda.html" class="flex items-center justify-center gap-2
+                               text-blue-600
+                               font-semibold">
+                            Voir l'agenda →
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
+
         </div>
+
     </section>
 
-    <!-- --------------------------------------EFFECTIFS---------------------->
+    <!-- -------------------------------------A PROPOS DE NOUSL-------------------------- -->
 
-    <section class="relative py-16 bg-cover bg-center"
-        style="background-image: url('images/ESU.jpg');">
-        <div class="absolute inset-0 bg-slate-900/80"></div>
+    <section class="bg-white">
+        <div class="py-10 md:py-14">
 
-        <div class="relative max-w-6xl mx-auto px-6">
-            <div class="grid md:grid-cols-4 gap-6">
+            <div class="max-w-7xl mx-auto px-6">
 
-                <div class="backdrop-blur-sm bg-white/10 border border-white/20 rounded-2xl p-8 text-center">
-                    <h3 class="text-5xl font-bold text-white">1 250+</h3>
-                    <p class="mt-2 text-gray-300">Nouveaux étudiants</p>
-                </div>
+                <div class="grid grid-cols-1
+                       lg:grid-cols-12
+                       gap-8
+                       items-center">
 
-                <div class="backdrop-blur-sm bg-white/10 border border-white/20 rounded-2xl p-8 text-center">
-                    <h3 class="text-5xl font-bold text-white">8 500+</h3>
-                    <p class="mt-2 text-gray-300">Anciens étudiants</p>
-                </div>
+                   
+                    <div class="lg:col-span-4">
 
-                <div class="backdrop-blur-sm bg-white/10 border border-white/20 rounded-2xl p-8 text-center">
-                    <h3 class="text-5xl font-bold text-white">5 300+</h3>
-                    <p class="mt-2 text-gray-300">Diplômés</p>
-                </div>
+                        <div class="relative
+                               h-[240px]
+                               md:h-[280px]
+                               overflow-hidden
+                               rounded-lg
+                               group">
 
-                <div class="backdrop-blur-sm bg-white/10 border border-white/20 rounded-2xl p-8 text-center">
-                    <h3 class="text-5xl font-bold text-white">420+</h3>
-                    <p class="mt-2 text-gray-300">Finalistes</p>
+                            <img src="images/fac.jpg" alt="Campus ISTM et ISP Méthodiste de Mulongo" class="w-full h-full
+                                   object-cover
+                                   group-hover:scale-105
+                                   transition-transform
+                                   duration-500">
+
+                            <div class="absolute inset-0
+                                   bg-blue-950/10
+                                   group-hover:bg-transparent
+                                   transition"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =================================================
+                     TEXTE
+                ================================================== -->
+                    <div class="lg:col-span-5">
+
+                        <span class="text-yellow-500
+                               font-semibold
+                               text-sm
+                               uppercase
+                               tracking-wide">
+                            Notre institution
+                        </span>
+
+
+                        <h2 class="mt-2
+                               text-3xl
+                               md:text-4xl
+                               font-bold
+                               text-blue-950
+                               leading-tight">
+                            À propos de notre institution
+                        </h2>
+
+
+                        <p class="mt-4
+                               text-gray-600
+                               text-sm
+                               md:text-base
+                               leading-relaxed">
+                            L'ISTM & ISP Methodist Mulongo est une institution
+                            universitaire dédiée à la formation de qualité,
+                            à la recherche et au service de la société.
+                        </p>
+
+
+                        <p class="mt-2
+                               text-gray-600
+                               text-sm
+                               md:text-base
+                               leading-relaxed">
+                            Notre mission est de former des professionnels
+                            compétents, responsables et engagés pour le
+                            développement de notre communauté.
+                        </p>
+
+
+                        <!-- BOUTON -->
+                        <a href="a-propos.html" class="inline-flex
+                               items-center
+                               gap-3
+                               mt-5
+                               px-5
+                               py-3
+                               bg-blue-600
+                               hover:bg-blue-700
+                               text-white
+                               text-sm
+                               font-semibold
+                               rounded-md
+                               transition-all
+                               duration-300">
+
+                            En savoir plus
+
+                            <span class="text-lg">
+                                →
+                            </span>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- =================================================
+                     MISSION / VISION / VALEURS
+                ================================================== -->
+                    <div class="lg:col-span-3">
+
+                        <div class="bg-gray-50
+                               rounded-lg
+                               p-5
+                               space-y-5">
+
+                            <!-- MISSION -->
+                            <div class="flex gap-4">
+
+                                <div class="flex-shrink-0
+                                       w-10 h-10
+                                       rounded-full
+                                       bg-yellow-100
+                                       text-yellow-600
+                                       flex items-center
+                                       justify-center">
+
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 3l2.5 5.5L20 10l-5.5 2.5L12 18l-2.5-5.5L4 10l5.5-1.5L12 3z" />
+                                    </svg>
+
+                                </div>
+
+                                <div>
+
+                                    <h3 class="font-bold
+                                           text-blue-950">
+                                        Notre mission
+                                    </h3>
+
+                                    <p class="text-sm
+                                           text-gray-500
+                                           mt-1">
+                                        Former pour servir
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- VISION -->
+                            <div class="flex gap-4">
+
+                                <div class="flex-shrink-0
+                                       w-10 h-10
+                                       rounded-full
+                                       bg-yellow-100
+                                       text-yellow-600
+                                       flex items-center
+                                       justify-center">
+
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4.5C7 4.5 3.5 9 2 12c1.5 3 5 7.5 10 7.5s8.5-4.5 10-7.5c-1.5-3-5-7.5-10-7.5z" />
+
+                                        <circle cx="12" cy="12" r="2.5" stroke-width="2" />
+
+                                    </svg>
+
+                                </div>
+
+                                <div>
+
+                                    <h3 class="font-bold
+                                           text-blue-950">
+                                        Notre vision
+                                    </h3>
+
+                                    <p class="text-sm
+                                           text-gray-500
+                                           mt-1">
+                                        Une référence académique
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- VALEURS -->
+                            <div class="flex gap-4">
+
+                                <div class="flex-shrink-0
+                                       w-10 h-10
+                                       rounded-full
+                                       bg-yellow-100
+                                       text-yellow-600
+                                       flex items-center
+                                       justify-center">
+
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z" />
+
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4" />
+
+                                    </svg>
+
+                                </div>
+
+                                <div>
+
+                                    <h3 class="font-bold
+                                           text-blue-950">
+                                        Nos valeurs
+                                    </h3>
+
+                                    <p class="text-sm
+                                           text-gray-500
+                                           mt-1">
+                                        Intégrité, excellence, service
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
+
         </div>
     </section>
 
@@ -644,18 +1647,18 @@
         <div class="max-w-7xl mx-auto px-6">
 
             <!-- Titre -->
-            <div class="text-center mb-14">
+            <div class="mb-14">
                 <h2 class="text-4xl font-bold text-gray-900">
                     Nos Émissions
                 </h2>
-                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                <p class="mt-4 text-gray-600">
                     Retrouvez nos émissions éducatives, interviews, débats et contenus inspirants réalisés par notre
                     communauté.
                 </p>
             </div>
 
             <!-- Grille vidéos -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 grid-cols-2">
 
                 <!-- Émission 1 -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition">
@@ -695,7 +1698,7 @@
                 </div>
 
                 <!-- Émission 3 -->
-                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:border-2 transition">
                     <img src="images/talk.jfif" alt="Émission 3" class="w-full h-52 object-cover" />
                     <div class="p-6">
                         <h3 class="text-xl font-semibold">
@@ -710,17 +1713,25 @@
                     </div>
                 </div>
 
-            </div>
+                <!-- Émission 4 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                    <img src="images/conf.jpg" alt="Émission 2" class="w-full h-52 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold">
+                            Interview des anciens étudiants
+                        </h3>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            Parcours inspirants de nos diplômés et leurs réussites professionnelles.
+                        </p>
+                        <a href="#" class="inline-block mt-4 text-blue-600 font-medium hover:underline">
+                            Regarder →
+                        </a>
+                    </div>
+                </div </div>
 
-            <!-- Bouton -->
-            <div class="text-center mt-12">
-                <a href="#"
-                    class="inline-flex items-center px-8 py-3 bg-red-600 text-white font-medium rounded-xl hover:bg-red-700 transition">
-                    Voir toutes les émissions
-                </a>
-            </div>
 
-        </div>
+
+            </div>
     </section>
 
     <!---------------------------D----------VIE ESTUDIANTINE--------------- -->
@@ -729,18 +1740,18 @@
         <div class="max-w-7xl mx-auto px-6">
 
             <!-- Titre -->
-            <div class="text-center mb-14">
+            <div class="  mb-14">
                 <h2 class="text-4xl font-bold text-gray-900">
                     Vie Estudiantine
                 </h2>
-                <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+                <p class="mt-4 text-gray-600">
                     Découvrez un environnement dynamique où les étudiants développent leurs compétences,
                     s’épanouissent et participent à des activités enrichissantes.
                 </p>
             </div>
 
             <!-- Grille -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8">
 
                 <!-- Associations -->
                 <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
@@ -750,6 +1761,17 @@
                         <h3 class="text-xl font-semibold">Associations étudiantes</h3>
                         <p class="mt-3 text-gray-600 text-sm">
                             Participez à des clubs et associations pour développer vos talents et votre leadership.
+                        </p>
+                    </div>
+                </div>
+                <!-- Culture -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="Activités culturelles"
+                        class="h-48 w-full object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold">Activités culturelles</h3>
+                        <p class="mt-3 text-gray-600 text-sm">
+                            Théâtre, musique, débats et événements pour enrichir la vie intellectuelle.
                         </p>
                     </div>
                 </div>
@@ -782,170 +1804,19 @@
 
         </div>
     </section>
-    <!-- -------------------------------------NOS PUBLICATIONS --------------->
-    <section class="bg-gray-100 py-20">
-        <div class="max-w-7xl mx-auto px-6">
-
-            <!-- Titre -->
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-gray-900">
-                    Nos Publications
-                </h2>
-                <div class="w-32 h-1 bg-blue-700 mx-auto mt-4"></div>
-            </div>
-
-            <!-- Cards -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
-
-                <!-- Card -->
-                <div
-                    class="bg-white rounded-xl p-8 border border-gray-200 shadow-md hover:shadow-xl transition-all duration-300">
-
-                    <div class="w-16 h-16 rounded-full bg-blue-800 flex items-center justify-center mb-8">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 6.253v13m0-13C10.832 5.483 9.246 5 7.5 5S4.168 5.483 3 6.253v13C4.168 18.483 5.754 18 7.5 18s3.332.483 4.5 1.253m0-13C13.168 5.483 14.754 5 16.5 5s3.332.483 4.5 1.253v13C19.832 18.483 18.246 18 16.5 18s-3.332.483-4.5 1.253" />
-                        </svg>
-                    </div>
-
-                    <h3 class="text-3xl font-medium text-slate-900 mb-5">
-                        Revues académiques
-                    </h3>
-
-                    <p class="text-gray-600 text-xl leading-9 mb-8">
-                        Revues scientifiques et académiques publiées par nos
-                        chercheurs et professeurs dans divers domaines
-                        d'expertise.
-                    </p>
-
-                    <a href="#" class="text-blue-800 text-xl hover:underline">
-                        Consulter les revues →
-                    </a>
-
-                </div>
-
-                <!-- Card -->
-                <div
-                    class="bg-white rounded-xl p-8 border border-gray-200 shadow-md hover:shadow-xl transition-all duration-300">
-
-                    <div class="w-16 h-16 rounded-full bg-blue-800 flex items-center justify-center mb-8">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6M8 4h8l4 4v12H8z" />
-                        </svg>
-                    </div>
-
-
-                    <h3 class="text-3xl font-medium text-slate-900 mb-5">
-                        Articles de recherche
-                    </h3>
-
-                    <p class="text-gray-600 text-xl leading-9 mb-8">
-                        Articles scientifiques publiés dans des revues
-                        internationales et des conférences par notre corps
-                        professoral.
-                    </p>
-
-                    <a href="#" class="text-blue-800 text-xl hover:underline">
-                        Voir les articles →
-                    </a>
-
-                </div>
-
-                <!-- Card -->
-                <div
-                    class="bg-white rounded-xl p-8 border border-gray-200 shadow-md hover:shadow-xl transition-all duration-300">
-
-                    <div class="w-16 h-16 rounded-full bg-blue-800 flex items-center justify-center mb-8">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 6.253v13m0-13C10.832 5.483 9.246 5 7.5 5S4.168 5.483 3 6.253v13C4.168 18.483 5.754 18 7.5 18s3.332.483 4.5 1.253m0-13C13.168 5.483 14.754 5 16.5 5s3.332.483 4.5 1.253v13C19.832 18.483 18.246 18 16.5 18s-3.332.483-4.5 1.253" />
-                        </svg>
-                    </div>
-
-                    <h3 class="text-3xl font-medium text-slate-900 mb-5">
-                        Ouvrages et Livres
-                    </h3>
-
-                    <p class="text-gray-600 text-xl leading-9 mb-8">
-                        Livres et monographies publiés par nos professeurs
-                        sur des sujets variés contribuant au savoir
-                        académique.
-                    </p>
-
-                    <a href="#" class="text-blue-800 text-xl hover:underline">
-                        Découvrir les ouvrages →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-    <!-- -------------------------------------EFFECTIFS----------------------->
-    <section class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-6">
-
-            <div class="text-center mb-12">
-                <h2 class="text-4xl font-bold text-gray-900">
-                    Programme de Formation
-                </h2>
-                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
-                    Une formation complète conçue pour développer les compétences
-                    techniques, professionnelles et managériales des étudiants.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                <div class="bg-white p-8 rounded-2xl shadow-sm border">
-                    <div class="text-3xl mb-4">📚</div>
-                    <h3 class="text-xl font-semibold mb-3">
-                        Fondamentaux
-                    </h3>
-                    <p class="text-gray-600">
-                        Introduction aux concepts de base, méthodologies et outils essentiels.
-                    </p>
-                </div>
-
-                <div class="bg-white p-8 rounded-2xl shadow-sm border">
-                    <div class="text-3xl mb-4">💻</div>
-                    <h3 class="text-xl font-semibold mb-3">
-                        Pratique Professionnelle
-                    </h3>
-                    <p class="text-gray-600">
-                        Travaux pratiques, projets réels et études de cas.
-                    </p>
-                </div>
-
-                <div class="bg-white p-8 rounded-2xl shadow-sm border">
-                    <div class="text-3xl mb-4">🚀</div>
-                    <h3 class="text-xl font-semibold mb-3">
-                        Spécialisation
-                    </h3>
-                    <p class="text-gray-600">
-                        Approfondissement des domaines clés et technologies avancées.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
     <!-- -------------------------------------GALERIES---------------------- -->
+
     <section class="max-w-7xl mx-auto px-4 py-10">
 
         <!-- Titre -->
-        <div class="text-center mb-8">
+        <div class=" mb-8">
             <h2 class="text-3xl font-bold text-gray-800">Galerie</h2>
-            <p class="text-gray-500 mt-2">Deux rangées d’images</p>
+            <p class="text-gray-500 mt-2">Une banque d'images </p>
         </div>
 
         <!-- Rangée 1 : 3 images -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-4">
 
             <div class="overflow-hidden rounded-xl group">
                 <img src="images/ESU.jpg"
@@ -991,132 +1862,276 @@
 
     </section>
 
-    <!-- --------------------------------CAROUSSEL-------------------------- -->
-
 
 
 </body>
 <!-- ---------------------------------------------FOOTER---------------------- -->
 
-<footer class="text-gray-600 body-font">
-    <div class="container px-5 py-14 mx-auto">
-        <div class="flex flex-wrap md:text-left text-center order-first">
-            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 class="title-font font-bold text-gray-900 tracking-widest text-sm mb-3">ISTM & ISTM MULONGO</h2>
-                <nav class="list-none mb-10">
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">RDC, Haut-Lomami</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Mulongo centre</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Colline du savoir</a>
-                    </li>
+<footer class="relative overflow-hidden bg-primary">
 
-                </nav>
-            </div>
-            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 class="title-font font-bold text-gray-900 tracking-widest text-sm mb-3">ENSEIGNEMENT</h2>
-                <nav class="list-none mb-10">
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Inscription</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Déliberation</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Bibliothèques</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Palmares</a>
-                    </li>
-                </nav>
-            </div>
-            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 class="title-font font-bold text-gray-900 tracking-widest text-sm mb-3">A PROPOS DE NOUS</h2>
-                <nav class="list-none mb-10">
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Histoire</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Comité de gestion</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">Infrastructure</a>
-                    </li>
-                    <li>
-                        <a class="text-gray-600 hover:text-gray-800">projets</a>
-                    </li>
-                </nav>
-            </div>
-            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">SUBSCRIBE</h2>
-                <div
-                    class="flex xl:flex-nowrap md:flex-nowrap lg:flex-wrap flex-wrap justify-center items-end md:justify-start">
-                    <div class="relative w-40 sm:w-auto xl:mr-4 lg:mr-0 sm:mr-4 mr-2">
-                        <label for="footer-field" class="leading-7 text-sm text-gray-600">Placeholder</label>
-                        <input type="text" id="footer-field" name="footer-field"
-                            class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:bg-transparent focus:ring-2 focus:ring-indigo-200 focus:border-indigo-500 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
-                    </div>
-                    <button
-                        class="lg:mt-2 xl:mt-0 flex-shrink-0 inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded">Button</button>
-                </div>
-                <p class="text-gray-500 text-sm mt-2 md:text-left text-center">Bitters chicharrones fanny pack
-                    <br class="lg:block hidden">waistcoat green juice
-                </p>
-            </div>
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute -right-20 -top-20 h-80 w-80 rounded-full border-[50px] border-white"></div>
+    <div class="absolute -bottom-32 -left-20 h-96 w-96 rounded-full border-[50px] border-white"></div>
+  </div>
+
+
+  <div class="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+
+    <div>
+
+      <div class="flex items-center gap-3 text-white">
+
+        <div class="flex h-12 w-12 items-center justify-center rounded-full border-2 border-secondary">
+          <img src="images/logo.png" class="h-15 w-20" alt="">
         </div>
-    </div>
-    <div class="bg-gray-100">
-        <div class="container px-5 py-6 mx-auto flex items-center sm:flex-row flex-col">
-            <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round"
-                    stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-indigo-500 rounded-full"
-                    viewBox="0 0 24 24">
-                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                </svg>
-                <span class="ml-3 text-xl">El Dorado Nursing school</span>
-            </a>
-            <p class="text-sm text-gray-500 sm:ml-6 sm:mt-0 mt-4">© 2026 El dorado —
-                <a href="https://twitter.com/knyttneve" rel="noopener noreferrer" class="text-gray-600 ml-1"
-                    target="_blank">@eldoradoistmmulongo2@gmail.com</a>
-            </p>
-            <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
-                <a class="text-gray-500">
-                    <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        class="w-5 h-5" viewBox="0 0 24 24">
-                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-                    </svg>
-                </a>
-                <a class="ml-3 text-gray-500">
-                    <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        class="w-5 h-5" viewBox="0 0 24 24">
-                        <path
-                            d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z">
-                        </path>
-                    </svg>
-                </a>
-                <a class="ml-3 text-gray-500">
-                    <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
-                        stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
-                    </svg>
-                </a>
-                <a class="ml-3 text-gray-500">
-                    <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
-                        stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
-                        <path stroke="none"
-                            d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z">
-                        </path>
-                        <circle cx="4" cy="4" r="2" stroke="none"></circle>
-                    </svg>
-                </a>
-            </span>
+
+        <div>
+          <p class="font-bold text-white">ISTM & ISP</p>
+          <p class="text-sm">Methodiste Mulongo</p>
         </div>
+
+      </div>
+
+      <p class="mt-5 text-sm leading-relaxed text-white">
+        Une institution engagée dans la formation,
+        la recherche et le développement de notre communauté.
+      </p>
+
     </div>
+
+
+    <div>
+
+      <h3 class="font-bold text-white">Institution</h3>
+
+      <ul class="mt-5 space-y-3 text-sm text-white">
+        <li><a href="#" class="hover:text-white">À propos</a></li>
+        <li><a href="#" class="hover:text-white">Direction</a></li>
+        <li><a href="#" class="hover:text-white">Facultés</a></li>
+        <li><a href="#" class="hover:text-white">Recherche</a></li>
+      </ul>
+
+    </div>
+
+
+    <div class="text-white">
+
+      <h3 class="font-bold text-white">Formations</h3>
+
+      <ul class="mt-5 space-y-3 text-sm">
+        <li><a href="#" class="hover:text-white">Programmes</a></li>
+        <li><a href="#" class="hover:text-white">Admission</a></li>
+        <li><a href="#" class="hover:text-white">Pré-inscription</a></li>
+        <li><a href="#" class="hover:text-white">Frais académiques</a></li>
+      </ul>
+
+    </div>
+
+
+    <div>
+
+      <h3 class="font-bold text-white">Contact</h3>
+
+      <ul class="mt-5 space-y-3 text-sm text-white">
+        <li>📍 Colline du savoir, Mulongo</li>
+        <li>☎ +243 81 23 45 678</li>
+        <li>✉ contact@istmisp-mulongo.cd</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+
+  <div class="border-t border-white/10 text-white">
+
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-6 py-5 text-sm md:flex-row lg:px-8">
+
+      <p>
+        © 2026 ISTM & ISP Methodist Mulongo. Tous droits réservés.
+      </p>
+
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white">Mentions légales</a>
+        <a href="#" class="hover:text-white">Confidentialité</a>
+        <a href="#" class="hover:text-white">Plan du site</a>
+      </div>
+
+    </div>
+
+  </div>
+
 </footer>
+ 
+
+
+
+
 <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+<!-- JAVASCRIPT CAROUSEL -->
+<script>
+
+    const slides = document.querySelectorAll('.hero-slide');
+    const indicators = document.querySelectorAll('.indicator');
+
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+
+    let currentSlide = 0;
+    let autoPlay;
+
+
+    function showSlide(index) {
+
+        if (index >= slides.length) {
+            currentSlide = 0;
+        }
+
+        if (index < 0) {
+            currentSlide = slides.length - 1;
+        }
+
+        slides.forEach((slide, i) => {
+
+            slide.classList.toggle(
+                'opacity-100',
+                i === currentSlide
+            );
+
+            slide.classList.toggle(
+                'opacity-0',
+                i !== currentSlide
+            );
+
+        });
+
+
+        indicators.forEach((indicator, i) => {
+
+            indicator.classList.toggle(
+                'w-10',
+                i === currentSlide
+            );
+
+            indicator.classList.toggle(
+                'w-3',
+                i !== currentSlide
+            );
+
+            indicator.classList.toggle(
+                'bg-yellow-400',
+                i === currentSlide
+            );
+
+            indicator.classList.toggle(
+                'bg-white/50',
+                i !== currentSlide
+            );
+
+        });
+    }
+
+
+    function nextSlide() {
+
+        currentSlide++;
+
+        if (currentSlide >= slides.length) {
+            currentSlide = 0;
+        }
+
+        showSlide(currentSlide);
+
+    }
+
+
+    function prevSlide() {
+
+        currentSlide--;
+
+        if (currentSlide < 0) {
+            currentSlide = slides.length - 1;
+        }
+
+        showSlide(currentSlide);
+
+    }
+
+
+    function startAutoPlay() {
+
+        autoPlay = setInterval(() => {
+            nextSlide();
+        }, 5000);
+
+    }
+
+
+    function resetAutoPlay() {
+
+        clearInterval(autoPlay);
+
+        startAutoPlay();
+
+    }
+
+
+    nextBtn.addEventListener('click', () => {
+
+        nextSlide();
+        resetAutoPlay();
+
+    });
+
+
+    prevBtn.addEventListener('click', () => {
+
+        prevSlide();
+        resetAutoPlay();
+
+    });
+
+
+    indicators.forEach((indicator, index) => {
+
+        indicator.addEventListener('click', () => {
+
+            currentSlide = index;
+
+            showSlide(currentSlide);
+
+            resetAutoPlay();
+
+        });
+
+    });
+
+
+    showSlide(currentSlide);
+    startAutoPlay();
+
+</script>
+<script>
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+
+        mobileMenu.classList.toggle('hidden');
+
+    });
+
+
+    // Fermer le menu après avoir cliqué sur un lien
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+    });
+
+</script>
 
 </html>
